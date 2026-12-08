@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Behavior 2D: Top-Down AI for Behavior Graph · Little Systems Studio</title>
+  <meta name="description" content="Top-down 2D versions of Unity's Behavior graph nodes on a 2D NavMesh, plus AI nodes, vision, hearing and six ready-made subgraphs for enemies, guards and companions. For Unity 6.">
+  <link rel="canonical" href="https://littlesystemsstudio.github.io/products/behavior-2d/">
+
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Little Systems Studio">
+  <meta property="og:title" content="Behavior 2D: Top-Down AI for Behavior Graph">
+  <meta property="og:description" content="Unity's Behavior graph nodes and NavMesh, brought to top-down 2D games. Pathfinding, perception and ready-made AI.">
+  <meta property="og:url" content="https://littlesystemsstudio.github.io/products/behavior-2d/">
+  <meta property="og:image" content="https://littlesystemsstudio.github.io/assets/img/products/behavior-2d/share-1200.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="A top-down level from the Behavior 2D demo with guards, vision cones and NavMesh paths.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0D1119" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+
+  <link rel="preload" href="../../assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement, t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+      root.setAttribute("data-theme-resolved", t || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Behavior 2D: Top-Down AI for Behavior Graph",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Unity 6.0 or newer",
+      "softwareVersion": "1.0.0",
+      "description": "Top-down 2D versions of Unity's Behavior graph nodes on a 2D NavMesh, plus AI nodes, vision, hearing and six ready-made subgraphs for enemies, guards and companions.",
+      "image": "https://littlesystemsstudio.github.io/assets/img/products/behavior-2d/share-1200.jpg",
+      "url": "https://littlesystemsstudio.github.io/products/behavior-2d/",
+      "publisher": { "@type": "Organization", "name": "Little Systems Studio", "url": "https://littlesystemsstudio.github.io/" }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../" aria-label="Little Systems Studio, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        <span>Little Systems<span class="brand-name-long"> Studio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../#products">Products</a></li>
+          <li class="optional"><a href="../../#about">About</a></li>
+          <li><a href="../../#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="crumbs wrap" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../#products">Products</a></li>
+        <li><span aria-current="page">Behavior 2D</span></li>
+      </ol>
+    </nav>
+
+    <section class="p-hero" aria-labelledby="p-title">
+      <div class="wrap">
+        <div>
+          <span class="status" data-status="in-review">In review at the Unity Asset Store</span>
+          <h1 id="p-title">Behavior 2D</h1>
+          <p class="subtitle">Top-Down AI for Behavior Graph</p>
+          <p class="lede">Unity's Behavior package and NavMesh are built for 3D. Behavior 2D brings them to top-down 2D games, so you can build enemy, guard and companion AI visually in Behavior Graph without writing your own pathfinding.</p>
+          <p class="note">Submitted to the Unity Asset Store in December 2026. The store link goes here as soon as it's live.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#features">See what's inside
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#quick-start">Quick start</a>
+          </div>
+          <ul class="tags" aria-label="Topics">
+            <li>Unity 6</li><li>Behavior Graph</li><li>2D NavMesh</li><li>Perception</li><li>Full C# source</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="../../assets/img/products/behavior-2d/art-1200.webp"
+               srcset="../../assets/img/products/behavior-2d/art-640.webp 640w, ../../assets/img/products/behavior-2d/art-1200.webp 1200w, ../../assets/img/products/behavior-2d/art-1500.webp 1500w"
+               sizes="(min-width: 900px) 640px, 100vw" width="1500" height="1000" fetchpriority="high"
+               alt="The Behavior 2D demo level drawn from its baked NavMesh. A guard's red vision cone has spotted the player and its path leads straight to them; a sentry walks towards a noise, a companion follows, and a coward heads for cover.">
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <ul class="stats" aria-label="At a glance">
+        <li><b>29</b><span>Behavior graph nodes</span></li>
+        <li><b>6</b><span>ready-made subgraphs</span></li>
+        <li><b>7</b><span>demo characters</span></li>
+        <li><b>54</b><span>automated tests</span></li>
+      </ul>
+    </div>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What's inside</p>
+          <h2 id="features-title">Unity's AI tools, made for top-down 2D</h2>
+        </div>
+        <ul class="feature-grid">
+          <li class="card feature">
+            <span class="node" style="color:var(--teal)" aria-hidden="true"></span>
+            <h3>Familiar nodes, in 2D</h3>
+            <p>Navigate To Location 2D, Patrol 2D, Look At 2D, Add Force 2D, Check Distance 2D and the rest have the same names and fields as Unity's own nodes, with Vector2 positions, angles in degrees, Rigidbody2D and ForceMode2D.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--blue)" aria-hidden="true"></span>
+            <h3>A real NavMesh for 2D</h3>
+            <p>NavMesh Surface 2D bakes Unity's own NavMesh flat on the XY plane from your 2D colliders and tilemaps, so NavMeshAgent pathfinding and avoidance work in top-down 2D. The AI Navigation package isn't needed.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--coral)" aria-hidden="true"></span>
+            <h3>Vision, hearing and memory</h3>
+            <p>Vision cones with Physics2D line of sight, hearing with a noise system, and short-term memory of where a target was last seen, with an optional suspicion meter.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--violet)" aria-hidden="true"></span>
+            <h3>Ready-made AI</h3>
+            <p>Nodes for following, wandering, fleeing, keeping distance, taking cover, investigating, attacking and returning to a post, plus patrol routes and cover points.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--yellow)" aria-hidden="true"></span>
+            <h3>Six subgraphs to drop in</h3>
+            <p>Common behaviours packaged for Unity's Run Subgraph node. Drop one into your graph, link your target and tune its settings on the node.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--green)" aria-hidden="true"></span>
+            <h3>Fully customisable</h3>
+            <p>Full C# source. The subgraphs and demo graphs are ordinary Behavior graphs you can open and edit. Attacks hook into your own combat code, and facing can rotate a sprite, flip it or drive an Animator.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="nodes" aria-labelledby="nodes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Graph nodes</p>
+          <h2 id="nodes-title">29 nodes, next to Unity's own</h2>
+          <p>In the graph editor the 2D nodes sit in the same categories as Unity's. Search for "2D" to list them all. Leave a node's Agent field unlinked and it acts on the GameObject running the graph.</p>
+        </div>
+        <div class="node-columns">
+          <div class="card node-list">
+            <h3>2D versions of Unity's nodes <small>15</small></h3>
+            <p>Same names as Unity's, with "2D" on the end.</p>
+            <ul>
+              <li>Navigate To Location</li><li>Navigate To Target</li><li>Patrol</li><li>Look At</li><li>Rotate</li>
+              <li>Set Rotation</li><li>Translate</li><li>Set Position</li><li>Set Position To Target</li><li>Add Force</li>
+              <li>Add Explosive Force</li><li>Add Torque</li><li>Set Velocity</li><li>Check Collisions In Radius</li><li>Check Distance</li>
+            </ul>
+          </div>
+          <div class="card node-list">
+            <h3>AI actions <small>10</small></h3>
+            <p>Behaviours most enemies and companions need.</p>
+            <ul>
+              <li>Follow Target</li><li>Wander</li><li>Flee From Target</li><li>Keep Distance From Target</li><li>Take Cover</li>
+              <li>Investigate Position</li><li>Attack Target</li><li>Return To Start</li><li>Patrol Route</li><li>Wait For Noise</li>
+            </ul>
+          </div>
+          <div class="card node-list">
+            <h3>Conditions <small>4</small></h3>
+            <p>For Conditional Guards, branches and aborts.</p>
+            <ul>
+              <li>Can See Target</li><li>Has Line Of Sight</li><li>Heard Noise</li><li>Target Remembered</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="subgraphs" aria-labelledby="subgraphs-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Subgraphs</p>
+          <h2 id="subgraphs-title">Six behaviours, ready to run</h2>
+          <p>Each is an ordinary Behavior graph that you run from your own with Unity's Run Subgraph node. Its settings show on the node, and it finishes with Success or Failure like any other node.</p>
+        </div>
+        <ul class="subgraphs">
+          <li class="card subgraph"><h3>Chase And Attack 2D</h3><p>Chases the target across the NavMesh, then attacks it.</p></li>
+          <li class="card subgraph"><h3>Investigate Noise 2D</h3><p>Walks to a noise it heard, looks around, then forgets it.</p></li>
+          <li class="card subgraph"><h3>Search Last Known Position 2D</h3><p>Goes to where the target was last seen, looks around, then searches nearby for a while.</p></li>
+          <li class="card subgraph"><h3>Flee And Hide 2D</h3><p>Takes the nearest cover hidden from the threat, or runs away if there is none.</p></li>
+          <li class="card subgraph"><h3>Ranged Combat 2D</h3><p>Keeps between a minimum and maximum distance from the target and attacks while it's in range and in sight.</p></li>
+          <li class="card subgraph"><h3>Guard Post 2D</h3><p>Walks back to where it started, faces the way it first faced, then waits.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Playable demo</p>
+          <h2 id="demo-title">Seven characters, each run by its own graph</h2>
+          <p>Open the demo scene and press Play: the NavMesh is already baked. Move with <kbd>WASD</kbd> or the arrow keys, sprint with <kbd>Shift</kbd> (noisy footsteps), shout with <kbd>Space</kbd>, and press <kbd>G</kbd> to show vision cones, hearing circles and paths.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Character</th><th scope="col">What it does</th></tr></thead>
+            <tbody>
+              <tr><td><span class="who"><i style="background:var(--coral)"></i>Guards</span></td><td>Patrol a loop and a ping-pong route. Step into a vision cone and they chase you and strike. Break line of sight and they search where they last saw you, then go back to patrolling. Sprint or shout nearby and they investigate.</td></tr>
+              <tr><td><span class="who"><i style="background:var(--violet)"></i>Sentry</span></td><td>Stands still and listens. Shout inside its hearing circle and it walks to the noise, waits, then returns to its post.</td></tr>
+              <tr><td><span class="who"><i style="background:var(--yellow)"></i>Coward</span></td><td>Wanders until you get close, then hides at the nearest cover out of your sight, or flees if no cover works.</td></tr>
+              <tr><td><span class="who"><i style="background:var(--blue)"></i>Wanderer</span></td><td>Wanders near its start point and turns to watch you when you come close.</td></tr>
+              <tr><td><span class="who"><i style="background:var(--green)"></i>Follower</span></td><td>Your companion. Follows you and stops a short distance away.</td></tr>
+              <tr><td><span class="who"><i style="background:var(--orange)"></i>Ranged</span></td><td>When you're in range and in sight, it keeps its distance and shoots. When you leave, it returns to its post.</td></tr>
+              <tr><td><span class="who"><i style="background:var(--teal)"></i>Patroller</span></td><td>Walks a list of waypoints, finding its way round a wall on the last leg.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quick-start" aria-labelledby="qs-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Quick start</p>
+          <h2 id="qs-title">From empty scene to a guard in five steps</h2>
+          <p>First install Unity's Behavior package (Window › Package Manager › Unity Registry › Behavior), then import Behavior 2D.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Bake a 2D NavMesh.</strong> GameObject › Little Systems › Behavior 2D › NavMesh Surface 2D. Set Agent Radius to about half your agents' width and Obstacle Layers to your wall layers, then press Bake.</li>
+          <li><strong>Add an agent.</strong> GameObject › Little Systems › Behavior 2D › 2D AI Agent creates a sprite with a Rigidbody2D, a NavMeshAgent set up for 2D, vision, hearing, memory and a Behavior Agent. Or add a NavMeshAgent to your own character and choose Set Up For 2D from its Inspector menu.</li>
+          <li><strong>Create a graph.</strong> Assets › Create › Behavior › Behavior Graph, and assign it to the agent's Behavior Agent.</li>
+          <li><strong>Add nodes.</strong> The 2D nodes sit next to Unity's in the same categories. Search for "2D" to see them all.</li>
+          <li><strong>Make your player findable.</strong> Give it the <code>Player</code> tag and a Collider2D, and call <code>NoiseSystem2D.Emit</code> when it makes a noise so agents can hear it.</li>
+        </ol>
+        <p style="margin-top:32px;color:var(--ink-2)">A complete guard graph, built exactly like the demo's:</p>
+<pre class="graph"><code>On Start (Repeat)
+└─ Sequence
+   ├─ Find Closest With Tag   <span class="m">(Unity's node: Tag "Player" → Target)</span>
+   └─ Try In Order
+      ├─ [<span class="c">Can See Target 2D</span>, abort Both]               → Run Subgraph: <span class="c">Chase And Attack 2D</span>
+      ├─ [<span class="c">Heard Noise 2D</span>, abort Lower Priority]       → Run Subgraph: <span class="c">Investigate Noise 2D</span>
+      ├─ [<span class="c">Target Remembered 2D</span>, abort Lower Priority] → Run Subgraph: <span class="c">Search Last Known Position 2D</span>
+      └─ <span class="c">Patrol Route 2D</span></code></pre>
+      </div>
+    </section>
+
+    <section class="section" id="requirements" aria-labelledby="req-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Requirements</p>
+          <h2 id="req-title">What you need</h2>
+        </div>
+        <div class="two-col">
+          <div class="card plain-card">
+            <h3>Unity and packages</h3>
+            <ul>
+              <li>Unity 6.0 (6000.0) or newer. Developed and tested on 6000.0.61f1.</li>
+              <li>Unity's free Behavior package (<code>com.unity.behavior</code>), tested with 1.0.17.</li>
+              <li>The built-in AI (NavMesh) and 2D Physics modules. The AI Navigation package isn't needed.</li>
+              <li>Demo only: URP with the 2D Renderer. The Input System package is optional.</li>
+            </ul>
+          </div>
+          <div class="card plain-card">
+            <h3>Render pipelines</h3>
+            <p>The toolkit has no rendering code, so it works with the Built-in Render Pipeline, URP and HDRP. The automated tests pass in URP and Built-in projects; HDRP hasn't been tested, and as HDRP isn't designed for 2D sprite games, URP or Built-in is recommended.</p>
+            <p>The demo scene needs URP's 2D Renderer. Elsewhere it shows pink materials, but the toolkit still works, and you can delete the Samples folder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fit" aria-labelledby="fit-title">
+      <div class="wrap">
+        <div class="two-col">
+          <div>
+            <p class="eyebrow">Good for</p>
+            <h2 id="fit-title" style="font-size:clamp(26px,3vw,34px)">Any top-down 2D game with AI characters</h2>
+            <ul class="genre-list">
+              <li>Stealth</li><li>Action RPGs</li><li>Twin-stick shooters</li><li>Roguelikes</li><li>Survival</li><li>Adventure</li>
+            </ul>
+            <p style="margin-top:18px;color:var(--ink-2)">Works with sprites, tilemaps and any render pipeline.</p>
+          </div>
+          <div class="card plain-card">
+            <h3>Not covered</h3>
+            <ul>
+              <li>Side-on platformer movement (gravity, jumping).</li>
+              <li>Off-mesh links such as jumps and ladders.</li>
+              <li>No platform-specific code, but it has only been tested in the Unity Editor on macOS.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="card contact-card">
+          <div>
+            <p class="eyebrow">Support</p>
+            <h2 id="support-title">Stuck, or found a bug?</h2>
+            <p>Email us and we'll help. Please include your Unity version, the Behavior package version, the Behavior 2D version and what happened. The full documentation is in the package, in <code>Documentation/README.md</code>.</p>
+            <dl class="facts">
+              <dt>Version</dt><dd>1.0.0</dd>
+              <dt>Publisher</dt><dd>Little Systems Studio</dd>
+              <dt>AI use</dt><dd>Developed with assistance from Claude (Anthropic); reviewed and tested by Little Systems Studio.</dd>
+            </dl>
+          </div>
+          <div class="contact-actions">
+            <div class="email">
+              <a href="mailto:lilsystemsstudio@gmail.com?subject=Behavior%202D">lilsystemsstudio@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="lilsystemsstudio@gmail.com" aria-describedby="copy-status">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="mailto:lilsystemsstudio@gmail.com?subject=Behavior%202D">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Email about Behavior 2D
+            </a>
+            <p class="contact-note" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../../">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        Little Systems Studio
+      </a>
+      <ul>
+        <li><a href="../../#products">Products</a></li>
+        <li><a href="./">Behavior 2D</a></li>
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+      <p class="legal">© 2026 Little Systems Studio. Unity is a trademark or registered trademark of Unity Technologies. This site uses no cookies or tracking.</p>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

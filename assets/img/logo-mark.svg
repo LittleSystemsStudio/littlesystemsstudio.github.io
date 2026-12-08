@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Little Systems Studio">
+  <!-- Three linked nodes in an L: a tiny system. Links use currentColor so the mark follows the text colour. -->
+  <path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/>
+  <circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/>
+  <circle cx="30" cy="29" r="4.6" fill="#FFD94D"/>
+</svg>

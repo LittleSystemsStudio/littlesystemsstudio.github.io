@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Systems Studio · Tools for Unity developers</title>
+  <meta name="description" content="Little Systems Studio makes gameplay systems, AI tools and editor extensions for Unity, each with full source code, documentation and a playable demo.">
+  <link rel="canonical" href="https://littlesystemsstudio.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Little Systems Studio">
+  <meta property="og:title" content="Little Systems Studio · Tools for Unity developers">
+  <meta property="og:description" content="Gameplay systems, AI tools and editor extensions for Unity, each with full source code, documentation and a playable demo.">
+  <meta property="og:url" content="https://littlesystemsstudio.github.io/">
+  <meta property="og:image" content="https://littlesystemsstudio.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Little Systems Studio: Tools · Systems · Solutions">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0D1119" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement, t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+      root.setAttribute("data-theme-resolved", t || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Little Systems Studio",
+      "url": "https://littlesystemsstudio.github.io/",
+      "logo": "https://littlesystemsstudio.github.io/apple-touch-icon.png",
+      "email": "lilsystemsstudio@gmail.com",
+      "slogan": "Tools · Systems · Solutions"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Little Systems Studio, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        <span>Little Systems<span class="brand-name-long"> Studio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li class="optional"><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Tools · Systems · Solutions</p>
+          <h1 id="hero-title">Little systems for <span class="accent">bigger games.</span></h1>
+          <p class="lede">Little Systems Studio makes gameplay systems, AI tools and editor extensions for Unity. Each one does a clear job, builds on Unity's own features, and comes with full source code, documentation and a playable demo.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#products">See products
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="products/behavior-2d/">Behavior 2D <span class="status" data-status="in-review" style="padding:2px 9px 2px 7px;font-size:12px">In review</span></a>
+          </div>
+        </div>
+
+        <figure class="level">
+          <div class="level-stage" id="level-stage"></div>
+          <figcaption>
+            <span>Live: the <a href="products/behavior-2d/">Behavior 2D</a> demo level, drawn from its real NavMesh.</span>
+            <button class="copy-btn" id="level-toggle" type="button" aria-pressed="false">Pause</button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Products</p>
+          <h2 id="products-title">What we make</h2>
+          <p>Unity packages that slot into the tools you already use.</p>
+        </div>
+        <ul class="product-grid" id="product-grid" data-base="">
+          <li class="card soon-card">
+            <div class="dots" aria-hidden="true"><i style="background:var(--coral)"></i><i style="background:var(--teal)"></i><i style="background:var(--yellow)"></i></div>
+            <h3>More on the way</h3>
+            <p>More Unity tools are in the works, and Notion templates for organising everyday life are coming soon. New products are added here as they launch.</p>
+          </li>
+        </ul>
+        <noscript>
+          <p style="margin-top:20px">Our first product is <a href="products/behavior-2d/">Behavior 2D: Top-Down AI for Behavior Graph</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Small systems, done properly</h2>
+        </div>
+        <div class="about-text">
+          <p>Little Systems Studio is an independent studio making tools for game developers. We build the systems most games need, such as AI, navigation and perception, and package them so you can drop them into your project and get back to making your game.</p>
+          <p>We would rather do one job well than promise everything, so every listing says what a product does, what it needs and what it doesn't cover.</p>
+        </div>
+        <ul class="principles" style="margin-top:40px">
+          <li class="card principle">
+            <span class="node" style="color:var(--coral)" aria-hidden="true"></span>
+            <h3>Built on Unity's own tools</h3>
+            <p>Our packages extend Unity's own systems, such as the Behavior package and the NavMesh, instead of replacing them. What you already know carries over.</p>
+          </li>
+          <li class="card principle">
+            <span class="node" style="color:var(--teal)" aria-hidden="true"></span>
+            <h3>Full source and real demos</h3>
+            <p>Every package includes its full C# source and a playable demo scene that shows each feature in use.</p>
+          </li>
+          <li class="card principle">
+            <span class="node" style="color:var(--yellow)" aria-hidden="true"></span>
+            <h3>Documented and tested</h3>
+            <p>Clear documentation with a quick start, and automated tests wherever they make sense.</p>
+          </li>
+          <li class="card principle">
+            <span class="node" style="color:var(--blue)" aria-hidden="true"></span>
+            <h3>Honest about limits</h3>
+            <p>Each listing states the Unity versions and render pipelines it was tested with, and what it doesn't do.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="card contact-card">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Questions, bugs or ideas?</h2>
+            <p>Email us about a product, a problem, or a tool you wish existed. For support, please include your Unity version, the package version and what happened.</p>
+          </div>
+          <div class="contact-actions">
+            <div class="email">
+              <a href="mailto:lilsystemsstudio@gmail.com">lilsystemsstudio@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="lilsystemsstudio@gmail.com" aria-describedby="copy-status">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="mailto:lilsystemsstudio@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Send an email
+            </a>
+            <p class="contact-note" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        Little Systems Studio
+      </a>
+      <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="products/behavior-2d/">Behavior 2D</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="legal">© 2026 Little Systems Studio. Unity is a trademark or registered trademark of Unity Technologies. This site uses no cookies or tracking.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/level-data.js"></script>
+  <script src="assets/js/level.js"></script>
+</body>
+</html>
