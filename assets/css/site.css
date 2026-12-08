@@ -363,6 +363,10 @@ kbd {
   background: var(--status-live);
   box-shadow: 0 0 0 4px color-mix(in srgb, var(--status-live) 22%, transparent);
 }
+.status[data-status="coming-soon"]::before {
+  background: var(--blue);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 22%, transparent);
+}
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; }
 .tags li {
@@ -775,3 +779,40 @@ td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .lost p { max-width: 30em; margin: 16px auto 0; color: var(--ink-2); font-size: 18px; }
 .lost .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
 .lost svg.stray { width: 120px; height: 120px; margin: 0 auto 8px; }
+
+/* ==========================================================================
+   Games
+   ========================================================================== */
+.page-head { padding: clamp(40px, 6vw, 72px) 0 0; }
+.page-head h1 { font-size: clamp(38px, 4.8vw, 56px); letter-spacing: -0.035em; }
+.page-head p { max-width: 40em; margin-top: 16px; color: var(--ink-2); font-size: 18px; }
+.page-head + .section { padding-top: clamp(32px, 4vw, 48px); }
+
+/* Phone screenshots: a row that scrolls sideways on small screens. */
+.shots {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(190px, 230px);
+  gap: 18px;
+  padding: 4px 2px 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  list-style: none;
+}
+.shots:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: var(--radius-sm); }
+.shots li { scroll-snap-align: start; }
+.shots figure { margin: 0; }
+.shots img {
+  width: 100%;
+  aspect-ratio: 9 / 20;
+  border: 6px solid #0D1119;
+  border-radius: 24px;
+  background: #0B0E14;
+  box-shadow: var(--shadow);
+}
+.shots figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+@media (min-width: 1100px) {
+  .shots { grid-auto-flow: row; grid-template-columns: repeat(6, minmax(0, 1fr)); overflow: visible; }
+}
+.shots-note { margin-top: 6px; color: var(--muted); font-size: 14px; }
+

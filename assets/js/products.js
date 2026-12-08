@@ -1,6 +1,7 @@
 /* ==========================================================================
-   Every product on the site. The home page's grid follows the order of this
-   list; set featured: true on the one to show large at the top.
+   Every product on the site. kind: "tool" products show on the home page,
+   kind: "game" products on the Games page (games/). Each grid follows the
+   order of this list; set featured: true on the one to show large at the top.
 
    status:
      "available"  – on sale. Give storeUrl so the card links to the store too.
@@ -11,6 +12,7 @@
 window.PRODUCTS = [
   {
     id: "behavior-2d",
+    kind: "tool",
     name: "Behavior 2D",
     subtitle: "Top-Down AI for Behavior Graph",
     platform: "Unity package",
@@ -25,6 +27,25 @@ window.PRODUCTS = [
     imageAlt:
       "A top-down level drawn from Behavior 2D's demo NavMesh: a guard's red vision cone has spotted the player while other characters patrol, hide and follow.",
     tags: ["Unity 6", "Behavior Graph", "2D NavMesh", "AI"],
+    featured: true,
+  },
+  {
+    id: "up-a-storey",
+    kind: "game",
+    name: "Up a Storey",
+    subtitle: "Tower Stacker",
+    platform: "Android game",
+    summary:
+      "Drop each storey from the crane and build the tallest tower in town. Slice off the overhang, chain Perfect drops, climb from morning to midnight and take on the daily tower.",
+    status: "coming-soon",
+    statusText: "Coming soon to Google Play",
+    storeUrl: null,
+    page: "games/up-a-storey/",
+    image: "assets/img/games/up-a-storey/art-1200.webp",
+    imageSmall: "assets/img/games/up-a-storey/art-640.webp",
+    imageAlt:
+      "Three phone screens from Up a Storey: a red-brick tower in the morning, the main menu, and the tower at night under the moon.",
+    tags: ["Android", "Free with optional ads", "Daily leaderboard", "Plays offline"],
     featured: true,
   },
 ];

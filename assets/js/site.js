@@ -86,7 +86,10 @@
   const grid = document.getElementById("product-grid");
   if (grid && Array.isArray(window.PRODUCTS)) {
     const base = grid.getAttribute("data-base") || "";
-    const html = window.PRODUCTS.map(function (p) { return card(p, base); }).join("");
+    const kind = grid.getAttribute("data-kind");
+    const html = window.PRODUCTS
+      .filter(function (p) { return !kind || (p.kind || "tool") === kind; })
+      .map(function (p) { return card(p, base); }).join("");
     grid.insertAdjacentHTML("afterbegin", html);
   }
 
