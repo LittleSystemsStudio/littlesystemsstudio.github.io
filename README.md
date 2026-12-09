@@ -14,6 +14,9 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `games/bloomhour/index.html` | The Bloomhour app page (also its support page) |
 | `bloomhour/privacy/index.html` | Bloomhour's privacy policy. The app links to this exact URL, so never move it |
 | `bloomhour/index.html` | A short address that redirects to `games/bloomhour/` |
+| `games/lamplit-car-park/index.html` | The Lamplit Car Park game page (also its support page) |
+| `lamplit-car-park/privacy/index.html` | Lamplit Car Park's privacy policy. The game links to this exact URL, so never move it |
+| `lamplit-car-park/index.html` | A short address that redirects to `games/lamplit-car-park/` |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
@@ -39,8 +42,9 @@ Games and apps share the Games & apps tab (its address stays `games/`).
    screenshots at 540×1200 as WebP, all in `assets/img/games/<id>/`. They're made from the app's own store
    screenshots with `make_images.py`, which is kept outside this repo.
 2. Add an entry to `assets/js/products.js` with `kind: "game"` or `kind: "app"` and `page: "games/<id>/"`.
-3. Copy `games/up-a-storey/` (a game) or `games/bloomhour/` (an app) to `games/<id>/` and rewrite it. An app's
-   JSON-LD uses `MobileApplication` with one of the `applicationCategory` values Google supports.
+3. Copy `games/lamplit-car-park/` (a game) or `games/bloomhour/` (an app) to `games/<id>/` and rewrite it. A game's
+   JSON-LD uses `"@type": ["VideoGame", "MobileApplication"]` with `GameApplication`; an app's uses `MobileApplication`
+   with one of the `applicationCategory` values Google supports.
 4. If it has a privacy policy, publish it at `<id>/privacy/index.html` (copy `bloomhour/privacy/`), link it from
    the page's support card and footer, and add `<id>/index.html` redirecting to `games/<id>/` (copy `bloomhour/index.html`).
 5. Add the page (and the privacy page) to `sitemap.xml`, and credit the images in `CREDITS.md`.

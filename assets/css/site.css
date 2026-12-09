@@ -544,6 +544,8 @@ kbd {
 .contact-card h2 { font-size: clamp(28px, 3.4vw, 40px); }
 .contact-card p { margin-top: 12px; color: var(--ink-2); font-size: 18px; }
 .contact-actions { display: flex; flex-direction: column; gap: 12px; }
+/* A long product name can wrap the email button on phones: keep both lines centred, balanced and readable. */
+.contact-actions .btn { padding-top: 10px; padding-bottom: 10px; line-height: 1.25; text-align: center; text-wrap: balance; }
 .email {
   display: flex;
   align-items: center;

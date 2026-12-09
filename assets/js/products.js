@@ -67,4 +67,22 @@ window.PRODUCTS = [
       "Three phone screens from Bloomhour: an apple tree in blossom chosen on a spring morning, an autumn garden bed full of plants, and lavender growing during a focus session at night.",
     tags: ["Android", "Focus timer", "Free with optional Premium", "No account"],
   },
+  {
+    id: "lamplit-car-park",
+    kind: "game",
+    name: "Lamplit Car Park",
+    subtitle: "Slide Puzzle",
+    platform: "Android game",
+    summary:
+      "Slide the cars aside and drive out of a calm, lamplit car park. 150 levels in five tiers, stars for the fewest moves, and a new daily puzzle with a daily leaderboard.",
+    status: "coming-soon",
+    statusText: "Coming soon to Google Play",
+    storeUrl: null,
+    page: "games/lamplit-car-park/",
+    image: "assets/img/games/lamplit-car-park/art-1200.webp",
+    imageSmall: "assets/img/games/lamplit-car-park/art-640.webp",
+    imageAlt:
+      "Three phone screens from Lamplit Car Park: a hard level, the main menu over a car park at night, and your yellow car driving out through the lifted barrier with its headlights on.",
+    tags: ["Android", "Free with optional ads", "Daily leaderboard", "Plays offline"],
+  },
 ];
