@@ -1,7 +1,8 @@
 /* ==========================================================================
-   Every product on the site. kind: "tool" products show on the home page,
-   kind: "game" products on the Games page (games/). Each grid follows the
-   order of this list; set featured: true on the one to show large at the top.
+   Every product on the site. kind: "tool" products show on the home page;
+   kind: "game" and kind: "app" products show together on the Games & apps
+   page (games/). Each grid follows the order of this list; set
+   featured: true on the one to show large at the top.
 
    status:
      "available"  – on sale. Give storeUrl so the card links to the store too.
@@ -47,5 +48,23 @@ window.PRODUCTS = [
       "Three phone screens from Up a Storey: a red-brick tower in the morning, the main menu, and the tower at night under the moon.",
     tags: ["Android", "Free with optional ads", "Daily leaderboard", "Plays offline"],
     featured: true,
+  },
+  {
+    id: "bloomhour",
+    kind: "app",
+    name: "Bloomhour",
+    subtitle: "Focus Garden",
+    platform: "Android app",
+    summary:
+      "Put your phone down and grow a calm garden, one focus session at a time. Fair focus rules, fifteen plants with no two alike, and a garden that changes with the seasons.",
+    status: "coming-soon",
+    statusText: "Coming soon to Google Play",
+    storeUrl: null,
+    page: "games/bloomhour/",
+    image: "assets/img/games/bloomhour/art-1200.webp",
+    imageSmall: "assets/img/games/bloomhour/art-640.webp",
+    imageAlt:
+      "Three phone screens from Bloomhour: an apple tree in blossom chosen on a spring morning, an autumn garden bed full of plants, and lavender growing during a focus session at night.",
+    tags: ["Android", "Focus timer", "Free with optional Premium", "No account"],
   },
 ];

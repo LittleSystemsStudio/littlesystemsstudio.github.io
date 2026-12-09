@@ -247,6 +247,7 @@ kbd {
   font-size: 15px;
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
 }
 .site-nav a:hover { color: var(--ink); background: var(--surface-2); }
 .site-nav a[aria-current="page"] { color: var(--ink); }
@@ -268,20 +269,28 @@ kbd {
 :root[data-theme-resolved="dark"] .theme-toggle .icon-sun { display: block; }
 :root[data-theme-resolved="dark"] .theme-toggle .icon-moon { display: none; }
 
-@media (max-width: 640px) {
+/* The header must fit on one row at every width (checked from 320px up):
+   760px and below: a shorter name and smaller links;
+   600px and below: About and Contact only in the footer;
+   440px and below: tighter, with the name on two lines ("Little" / "Systems");
+   370px and below: the logo alone. */
+@media (max-width: 760px) {
   .brand-name-long { display: none; }
   .site-header .wrap { gap: 8px; }
   .site-nav a { padding: 8px 8px; font-size: 14px; }
 }
-@media (max-width: 420px) {
+@media (max-width: 600px) {
+  .site-nav li.optional { display: none; }
+}
+@media (max-width: 440px) {
   .site-header .wrap { gap: 6px; }
   .brand { gap: 8px; font-size: 15px; }
   .brand svg { width: 26px; height: 26px; }
   .site-nav ul { gap: 0; }
-  .site-nav a { padding: 8px 7px; }
-  .site-nav li.optional { display: none; }
+  .site-nav a { padding: 8px 6px; }
+  .site-header .brand > span { width: min-content; white-space: normal; line-height: 1.15; }
 }
-@media (max-width: 350px) {
+@media (max-width: 370px) {
   .site-header .brand > span { display: none; }
 }
 
@@ -816,3 +825,22 @@ td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
 }
 .shots-note { margin-top: 6px; color: var(--muted); font-size: 14px; }
 
+
+/* ==========================================================================
+   Policy pages (privacy policies)
+   ========================================================================== */
+.policy { padding: clamp(24px, 4vw, 40px) 0 clamp(56px, 8vw, 96px); }
+.policy-head h1 { font-size: clamp(34px, 4.4vw, 50px); letter-spacing: -0.03em; }
+.policy-date { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+.prose { max-width: 44em; margin-top: clamp(24px, 3vw, 32px); color: var(--ink-2); font-size: 17px; }
+.prose > * + * { margin-top: 14px; }
+.prose h2 { margin-top: 44px; color: var(--ink); font-size: clamp(22px, 2.4vw, 26px); letter-spacing: -0.02em; }
+.prose h2 + * { margin-top: 12px; }
+.prose ul { display: grid; gap: 6px; padding-left: 22px; }
+.prose li::marker { color: var(--accent); }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose a { overflow-wrap: anywhere; }
+.prose .policy-summary { margin-top: 28px; padding: 24px 26px; }
+.prose .policy-summary h2 { margin-top: 0; }
+.prose .policy-summary ul { margin-top: 12px; }

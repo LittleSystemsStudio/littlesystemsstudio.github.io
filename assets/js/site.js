@@ -86,9 +86,9 @@
   const grid = document.getElementById("product-grid");
   if (grid && Array.isArray(window.PRODUCTS)) {
     const base = grid.getAttribute("data-base") || "";
-    const kind = grid.getAttribute("data-kind");
+    const kinds = (grid.getAttribute("data-kind") || "").split(" ").filter(Boolean);
     const html = window.PRODUCTS
-      .filter(function (p) { return !kind || (p.kind || "tool") === kind; })
+      .filter(function (p) { return !kinds.length || kinds.indexOf(p.kind || "tool") !== -1; })
       .map(function (p) { return card(p, base); }).join("");
     grid.insertAdjacentHTML("afterbegin", html);
   }

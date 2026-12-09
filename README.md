@@ -9,14 +9,17 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 |---|---|
 | `index.html` | Home page: hero with the live level, products, about, contact |
 | `products/behavior-2d/index.html` | The Behavior 2D product page (also its support page) |
-| `games/index.html` | The Games tab: a grid of every `kind: "game"` product |
+| `games/index.html` | The Games & apps tab: a grid of every `kind: "game"` and `kind: "app"` product, in list order |
 | `games/up-a-storey/index.html` | The Up a Storey game page (also its support page) |
-| `assets/js/products.js` | **Every product and game**, in display order. `kind: "tool"` shows on the home page, `kind: "game"` on the Games page |
+| `games/bloomhour/index.html` | The Bloomhour app page (also its support page) |
+| `bloomhour/privacy/index.html` | Bloomhour's privacy policy. The app links to this exact URL, so never move it |
+| `bloomhour/index.html` | A short address that redirects to `games/bloomhour/` |
+| `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
 | `assets/css/site.css` | All styles. Colours are at the top: dark first, then light |
 | `assets/fonts/` | Inter Regular and SemiBold (SIL Open Font License; see `CREDITS.md`) |
-| `assets/img/` | Product art and the link-preview image |
+| `assets/img/` | Product, game and app art, phone screenshots and the link-preview images |
 | `404.html` | "Page not found" |
 | `CREDITS.md` | Where every font and image comes from, and its licence |
 
@@ -28,12 +31,19 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 3. Give it a page: copy `products/behavior-2d/` to `products/<id>/` and rewrite it.
 4. Add the page to `sitemap.xml`.
 
-## Add a game
+## Add a game or app
 
-1. Make its art (3:2, as above) in `assets/img/games/<id>/`, plus phone screenshots at 540×1200 as WebP.
-2. Add an entry to `assets/js/products.js` with `kind: "game"` and `page: "games/<id>/"`.
-3. Copy `games/up-a-storey/` to `games/<id>/` and rewrite it.
-4. Add the page to `sitemap.xml`.
+Games and apps share the Games & apps tab (its address stays `games/`).
+
+1. Make its art (3:2, saved as WebP at 1500×1000, 1200×800 and 640×427), a 1200×630 `share-1200.jpg`, and phone
+   screenshots at 540×1200 as WebP, all in `assets/img/games/<id>/`. They're made from the app's own store
+   screenshots with `make_images.py`, which is kept outside this repo.
+2. Add an entry to `assets/js/products.js` with `kind: "game"` or `kind: "app"` and `page: "games/<id>/"`.
+3. Copy `games/up-a-storey/` (a game) or `games/bloomhour/` (an app) to `games/<id>/` and rewrite it. An app's
+   JSON-LD uses `MobileApplication` with one of the `applicationCategory` values Google supports.
+4. If it has a privacy policy, publish it at `<id>/privacy/index.html` (copy `bloomhour/privacy/`), link it from
+   the page's support card and footer, and add `<id>/index.html` redirecting to `games/<id>/` (copy `bloomhour/index.html`).
+5. Add the page (and the privacy page) to `sitemap.xml`, and credit the images in `CREDITS.md`.
 
 ## When a product goes live
 
