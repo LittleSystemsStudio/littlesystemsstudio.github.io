@@ -17,6 +17,7 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `games/lamplit-car-park/index.html` | The Lamplit Car Park game page (also its support page) |
 | `lamplit-car-park/privacy/index.html` | Lamplit Car Park's privacy policy. The game links to this exact URL, so never move it |
 | `lamplit-car-park/index.html` | A short address that redirects to `games/lamplit-car-park/` |
+| `honeystone/privacy/index.html` | Honeystone's privacy policy, including how to delete your data (`#deleting-your-data`, which Play Console links to). The game links to this exact URL, so never move it. Honeystone has no game page yet |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
