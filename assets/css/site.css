@@ -821,6 +821,8 @@ td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
   background: #0B0E14;
   box-shadow: var(--shadow);
 }
+/* Games whose store screenshots are 1080x1920 (9:16) show them uncropped. */
+.shots.is-9x16 img { aspect-ratio: 9 / 16; }
 .shots figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; }
 @media (min-width: 1100px) {
   .shots { grid-auto-flow: row; grid-template-columns: repeat(6, minmax(0, 1fr)); overflow: visible; }

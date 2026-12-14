@@ -17,7 +17,13 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `games/lamplit-car-park/index.html` | The Lamplit Car Park game page (also its support page) |
 | `lamplit-car-park/privacy/index.html` | Lamplit Car Park's privacy policy. The game links to this exact URL, so never move it |
 | `lamplit-car-park/index.html` | A short address that redirects to `games/lamplit-car-park/` |
-| `honeystone/privacy/index.html` | Honeystone's privacy policy, including how to delete your data (`#deleting-your-data`, which Play Console links to). The game links to this exact URL, so never move it. Honeystone has no game page yet |
+| `games/honeystone/index.html` | The Honeystone game page (also its support page) |
+| `honeystone/privacy/index.html` | Honeystone's privacy policy, including how to delete your data (`#deleting-your-data`, which Play Console links to). The game links to this exact URL, so never move it |
+| `honeystone/index.html` | A short address that redirects to `games/honeystone/` |
+| `games/slip-road/index.html`, `games/mown/index.html`, `games/teatime-sudoku/index.html` | The Slip Road, Mown and Teatime Sudoku game pages (also their support pages) |
+| `slip-road/privacy/`, `mown/privacy/`, `teatime-sudoku/privacy/` | Their privacy policies. Each game links to its exact URL, so never move them |
+| `slip-road/index.html`, `mown/index.html`, `teatime-sudoku/index.html` | Short addresses that redirect to each game's page |
+| `games/seaside-stacks/index.html` | The Seaside Stacks game page (also its support page). It has no privacy policy yet |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
@@ -41,13 +47,17 @@ Games and apps share the Games & apps tab (its address stays `games/`).
 
 1. Make its art (3:2, saved as WebP at 1500×1000, 1200×800 and 640×427), a 1200×630 `share-1200.jpg`, and phone
    screenshots at 540×1200 as WebP, all in `assets/img/games/<id>/`. They're made from the app's own store
-   screenshots with `make_images.py`, which is kept outside this repo.
+   screenshots with `make_images.py`, which is kept outside this repo. If the game only has 1080×1920 (9:16) store
+   screenshots, make them with `--aspect 9:16` (540×960, so nothing is cropped) and give the page's screenshot list
+   `class="shots is-9x16"` and `height="960"`, as Slip Road, Mown, Teatime Sudoku and Seaside Stacks do.
 2. Add an entry to `assets/js/products.js` with `kind: "game"` or `kind: "app"` and `page: "games/<id>/"`.
 3. Copy `games/lamplit-car-park/` (a game) or `games/bloomhour/` (an app) to `games/<id>/` and rewrite it. A game's
    JSON-LD uses `"@type": ["VideoGame", "MobileApplication"]` with `GameApplication`; an app's uses `MobileApplication`
    with one of the `applicationCategory` values Google supports.
-4. If it has a privacy policy, publish it at `<id>/privacy/index.html` (copy `bloomhour/privacy/`), link it from
-   the page's support card and footer, and add `<id>/index.html` redirecting to `games/<id>/` (copy `bloomhour/index.html`).
+4. If it has a privacy policy, publish it at `<id>/privacy/index.html` (copy `bloomhour/privacy/`, or make it with
+   `privacy_md_to_html.py`, which copies `honeystone/privacy/`), link it from the page's support card and footer, and
+   add `<id>/index.html` redirecting to `games/<id>/` (copy `bloomhour/index.html`). The privacy page's breadcrumb and
+   footer link back to `games/<id>/`.
 5. Add the page (and the privacy page) to `sitemap.xml`, and credit the images in `CREDITS.md`.
 
 ## When a product goes live
