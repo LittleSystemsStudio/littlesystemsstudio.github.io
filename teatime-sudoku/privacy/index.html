@@ -74,7 +74,7 @@
         <header class="policy-head">
           <p class="eyebrow">Privacy policy</p>
           <h1 id="policy-title">Teatime Sudoku privacy policy</h1>
-          <p class="policy-date">Last updated: <time datetime="2026-12-16">16 December 2026</time></p>
+          <p class="policy-date">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
         </header>
 
         <div class="prose">
@@ -88,7 +88,7 @@
               <li><strong>Your puzzles, notes, times, stats and settings stay on your device.</strong> We never receive them.</li>
               <li><strong>Ads:</strong> the free version shows a banner at the bottom of the screen, a full-screen ad now and then between puzzles, and an optional video you can choose to watch for a hint. They come from LevelPlay (by Unity) and its ad partners. On Android, <strong>ads are non-personalised unless you choose personalised ads</strong> in Settings &rsaquo; Ad choices. <strong>On iPhone and iPad, ads are always non-personalised</strong>, and the game never asks to track you.</li>
               <li><strong>Purchases:</strong> "Remove ads" and an optional "Buy the developer a drink" tip are sold through Google Play on Android and the App Store on iPhone and iPad, using Unity IAP.</li>
-              <li><strong>Daily leaderboard (not switched on yet):</strong> once it is, the game signs in anonymously to Unity Gaming Services each time it starts. They receive an anonymous player ID, a made-up player name and the time and mistakes of your first go at each day's Daily puzzle.</li>
+              <li><strong>Daily leaderboard:</strong> the game signs in anonymously to Unity Gaming Services each time it starts. They receive an anonymous player ID, a made-up player name and the time and mistakes of your first go at each day's Daily puzzle. On iPhone and iPad you can delete this player in Settings.</li>
               <li><strong>No analytics of our own, no chat and no notifications.</strong></li>
               <li><strong>Deleting your data:</strong> see <a href="#deleting-your-data">section 7</a>.</li>
             </ul>
@@ -98,16 +98,16 @@
           <p>The game saves these on your device only. We never receive them:</p>
           <ul>
             <li>puzzles in progress: the numbers and notes you've written, your mistakes, the clock and your undo history;</li>
-            <li>where you are in each grade's book of puzzles, and the grade you last played;</li>
+            <li>where you are in each grade's book of puzzles, the grade you last played, and the puzzle book's record of each puzzle you've played (when you solved it and how often, your best time with its mistakes and hints, or that you started it);</li>
             <li>your stats for each grade (puzzles solved, best and average times, clean streaks, hints and mistakes), your overall totals, and your last 60 Daily puzzle results, best Daily time and Daily streak;</li>
             <li>today's Daily puzzle go (including a practice go in progress) and the date it belongs to;</li>
-            <li>settings (sound, music, their volumes, vibration on Android, reduced motion, grid highlights, show mistakes, tidy notes, the clock, the number pad side, your paper, and whether you've seen How to play);</li>
+            <li>settings (sound, music, their volumes, vibration on Android, reduced motion, grid highlights, show mistakes, tidy notes, the clock, the number pad side, your paper, whether you've seen How to play, and whether you've answered the question about showing mistakes);</li>
             <li>your ad choice and when you made it (Android only);</li>
             <li>whether you own Remove ads, the store order numbers of recent purchases (so an order is never added twice) and when the store last confirmed them;</li>
             <li>how many drinks you've bought the developer, when you last did, and the store order numbers of your last 50 (so a drink is never counted twice);</li>
-            <li>for the daily leaderboard, once it's switched on: a score waiting to be sent, the last score the board accepted, the days whose final place is still to be checked, your best finishing place and which board notices you've read. Unity's sign-in software also keeps your anonymous player signed in, so you keep the same player and name.</li>
+            <li>for the daily leaderboard: a score waiting to be sent, the last score the board accepted, the days whose final place is still to be checked, your best finishing place and which board notices you've read. Unity's sign-in software also keeps your anonymous player signed in, so you keep the same player and name. If you've deleted your leaderboard player, the game remembers that instead, so it doesn't make a new one until you ask for one.</li>
           </ul>
-          <p>You can reset your stats in Settings &rsaquo; Reset stats. It clears your solved counts, times, streaks and Daily results. Your settings, puzzles in progress, your place in each book, today's Daily go, your ad choice, Remove ads, your drinks and the leaderboard record on your device stay, and it doesn't remove anything from the online board. To remove everything, uninstall the app. On Android you can instead clear the app's storage in your phone's settings.</p>
+          <p>You can reset your stats in Settings &rsaquo; Reset stats. It clears your solved counts, times, streaks, Daily results and the puzzle book's results. Your settings, puzzles in progress, your place in each book, today's Daily go, your ad choice, Remove ads, your drinks and the leaderboard record on your device stay, and it doesn't remove anything from the online board. To remove everything, uninstall the app. On Android you can instead clear the app's storage in your phone's settings.</p>
 
           <h2 id="ads">2. Ads (LevelPlay by Unity, and its ad partners)</h2>
           <p>The free version shows:</p>
@@ -155,9 +155,8 @@
 
           <h2 id="leaderboard">4. The daily leaderboard (Unity Gaming Services)</h2>
           <p>The Daily puzzle has an online leaderboard run by <strong>Unity Gaming Services</strong> (Unity Authentication and Unity Leaderboards). Unity runs it for us as our service provider (processor).</p>
-          <p><strong>It isn't switched on yet.</strong> Until it is, the game doesn't contact Unity Gaming Services at all, and signs nobody in. On Android the board says it isn't available yet; on iPhone and iPad the game shows nothing about it. When it's switched on in an update, it works like this:</p>
           <ul>
-            <li><strong>No sign-up.</strong> Each time the game starts with a connection, Unity signs you in anonymously, even if you don't open the Daily puzzle, so the game can show today's board and your place. Unity creates:
+            <li><strong>No sign-up.</strong> Each time the game starts with a connection, Unity signs you in anonymously, even if you don't open the Daily puzzle, so the game can show today's board and your place. If you've deleted your leaderboard player, it doesn't sign in again until you open the leaderboard or finish a new Daily puzzle. Unity creates:
               <ul>
                 <li>a random <strong>player ID</strong>;</li>
                 <li>a made-up <strong>player name</strong>. You never type a name.</li>
@@ -167,6 +166,14 @@
             <li><strong>What is sent:</strong> your player ID, your made-up name, and your <strong>time</strong> (including 20 seconds added for each mistake) and <strong>number of mistakes</strong> on your first go at each day's Daily puzzle. Practice goes are never sent. Unity also records when it arrived, and processes standard technical data such as your IP address, from which an approximate location can be worked out.</li>
             <li><strong>Who sees it:</strong> other players see your made-up name, time and mistakes on that day's board. We can see the board in the Unity dashboard.</li>
             <li><strong>How long:</strong> the board resets every day at about 00:00 UTC. Unity keeps the closed boards as archives (the game reads your final place from them to show your best finish), and keeps your anonymous player until it's deleted.</li>
+            <li><strong>Deleting your player (iPhone and iPad):</strong> in <strong>Settings &rsaquo; Leaderboard &rsaquo; Delete my leaderboard player</strong>.
+              <ul>
+                <li>It deletes your anonymous player at Unity straight away, and your best daily finish and any result waiting to be sent from your device. It needs a connection; if it doesn't work, nothing changes on your device and you can try again.</li>
+                <li>It doesn't delete results you've already sent. Today's stays on the leaderboard until it resets at about 00:00 UTC, and the closed boards that Unity keeps still hold your made-up name and result. To ask us to remove those, see <a href="#deleting-your-data">section 7</a>.</li>
+                <li>Your puzzles, stats, streak, settings and purchases stay.</li>
+                <li>Opening the leaderboard, or finishing a new Daily puzzle, makes a new anonymous player.</li>
+              </ul>
+            </li>
             <li><strong>Without a connection:</strong> your result waits on your device and is sent the next time you open the game that same day (UTC). If the day ends first, it isn't sent.</li>
             <li><strong>Account notices:</strong> if Unity ever takes action on your player, the game shows Unity's notice. This is required by the EU Digital Services Act.</li>
           </ul>
@@ -174,6 +181,7 @@
           <ul>
             <li><a href="https://docs.unity.com/en-us/authentication/privacy-and-consent/google-data-safety">docs.unity.com/en-us/authentication/privacy-and-consent/google-data-safety</a></li>
             <li><a href="https://docs.unity.com/en-us/leaderboards/privacy-and-consent/google-play-data-safety">docs.unity.com/en-us/leaderboards/privacy-and-consent/google-play-data-safety</a></li>
+            <li><a href="https://docs.unity.com/en-us/leaderboards/privacy-and-consent/overview">docs.unity.com/en-us/leaderboards/privacy-and-consent/overview</a></li>
           </ul>
 
           <h2 id="children">5. Children</h2>
@@ -199,7 +207,13 @@
                 <li>To delete everything, uninstall the app. On Android you can instead clear the app's storage in your phone's settings (Apps &rsaquo; Teatime Sudoku &rsaquo; Storage &rsaquo; Clear storage).</li>
               </ul>
             </li>
-            <li><strong>Your leaderboard player and scores</strong> (once the leaderboard is switched on): email <a href="mailto:lilsystemsstudio@gmail.com?subject=Teatime%20Sudoku%20privacy">lilsystemsstudio@gmail.com</a> with the made-up name shown on the board and a day you played the Daily puzzle. We'll ask Unity to delete them.</li>
+            <li><strong>Your leaderboard player:</strong>
+              <ul>
+                <li>On iPhone and iPad, delete it in Settings &rsaquo; Leaderboard &rsaquo; Delete my leaderboard player. Uninstalling the app doesn't delete it, so do this first if you want it gone.</li>
+                <li>On Android, email <a href="mailto:lilsystemsstudio@gmail.com?subject=Teatime%20Sudoku%20privacy">lilsystemsstudio@gmail.com</a> with the made-up name shown on the leaderboard page and a day you played the Daily puzzle, and we'll delete it.</li>
+              </ul>
+            </li>
+            <li><strong>Results you've already sent:</strong> email <a href="mailto:lilsystemsstudio@gmail.com?subject=Teatime%20Sudoku%20privacy">lilsystemsstudio@gmail.com</a> with your made-up name and the days you played, and ask us to remove them. On iPhone and iPad, note the name before you delete your player: the question that asks you to confirm shows it.</li>
             <li><strong>Data collected for ads and purchases</strong> (LevelPlay, Unity Ads and Unity IAP): Unity holds it, not us. Ask Unity to delete it as explained in Unity's privacy policy (<a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a>). On Android you can also reset or delete your advertising ID in your phone's settings, which unlinks future ads from past data.</li>
             <li><strong>Your purchases:</strong> Google Play or the App Store keeps the record of Remove ads and of any drinks with your Google account or Apple Account (a reinstall can restore Remove ads; drinks aren't restored). Google and Apple explain how to manage purchases in your account.</li>
             <li><strong>Anything else,</strong> or if you'd like help: email <a href="mailto:lilsystemsstudio@gmail.com?subject=Teatime%20Sudoku%20privacy">lilsystemsstudio@gmail.com</a> with "Teatime Sudoku" in the subject. We'll reply within a month and delete anything we hold about you.</li>
