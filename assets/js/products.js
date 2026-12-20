@@ -175,4 +175,22 @@ window.PRODUCTS = [
       "Three phone screens from Seaside Stacks: a burger at the grill at sunset, the menu on the pier, and a tall sundae at the sundae bar.",
     tags: ["Android", "Free with optional ads", "Daily special", "Plays offline"],
   },
+  {
+    id: "updraught",
+    kind: "game",
+    name: "Updraught",
+    subtitle: "Fell Glider",
+    platform: "iPhone and iPad game",
+    summary:
+      "Glide down a misty valley with one thumb. Dodge mountains, pines and hot-air balloons, ride the golden warm air and collect feathers to unlock new gliders.",
+    status: "coming-soon",
+    statusText: "Coming soon to the App Store",
+    storeUrl: null,
+    page: "games/updraught/",
+    image: "assets/img/games/updraught/art-1200.webp",
+    imageSmall: "assets/img/games/updraught/art-640.webp",
+    imageAlt:
+      "Three phone screens from Updraught: a purple paraglider over a misty valley at dawn, gliding past snow-topped mountains in the morning, and flying towards warm air at dusk.",
+    tags: ["iPhone and iPad", "Free with optional ads", "One thumb", "Plays offline"],
+  },
 ];

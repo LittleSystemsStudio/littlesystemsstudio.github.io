@@ -23,7 +23,8 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `games/slip-road/index.html`, `games/mown/index.html`, `games/teatime-sudoku/index.html` | The Slip Road, Mown and Teatime Sudoku game pages (also their support pages) |
 | `slip-road/privacy/`, `mown/privacy/`, `teatime-sudoku/privacy/` | Their privacy policies. Each game links to its exact URL, so never move them |
 | `slip-road/index.html`, `mown/index.html`, `teatime-sudoku/index.html` | Short addresses that redirect to each game's page |
-| `games/seaside-stacks/index.html` | The Seaside Stacks game page (also its support page). It has no privacy policy yet |
+| `games/seaside-stacks/index.html` | The Seaside Stacks game page (also its support page). Its privacy policy is at `seaside-stacks/privacy/` |
+| `games/updraught/index.html`, `updraught/privacy/`, `updraught/index.html` | The Updraught game page (also its support page), its privacy policy (the game links to this exact URL, so never move it) and a short address that redirects to the game page |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
