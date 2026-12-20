@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moonstile: Moon Phases · Little Systems Studio</title>
+  <meta name="description" content="The Moon as it is right now, over quiet British countryside, with every full moon, supermoon and eclipse for a year ahead. Coming soon to the App Store for iPhone and iPad.">
+  <link rel="canonical" href="https://littlesystemsstudio.github.io/games/moonstile/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Little Systems Studio">
+  <meta property="og:title" content="Moonstile: Moon Phases">
+  <meta property="og:description" content="Tonight's Moon and what's next: phases, full moons, supermoons and eclipses. Coming soon to the App Store.">
+  <meta property="og:url" content="https://littlesystemsstudio.github.io/games/moonstile/">
+  <meta property="og:image" content="https://littlesystemsstudio.github.io/assets/img/games/moonstile/share-1200.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Three phone screens from Moonstile: the calendar for December with every evening's Moon, tonight's waxing gibbous Moon over dark hills, and a thin crescent in a dusk sky.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0D1119" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+
+  <link rel="preload" href="../../assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement, t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+      root.setAttribute("data-theme-resolved", t || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "Moonstile: Moon Phases",
+      "applicationCategory": "WeatherApplication",
+      "operatingSystem": "iOS, Android",
+      "description": "A calm Moon phases app: the Moon as it is right now, a calendar of every evening's Moon, and the next twelve months of full moons, supermoons and eclipses, with reminders. Works offline, with no account and no location.",
+      "image": "https://littlesystemsstudio.github.io/assets/img/games/moonstile/share-1200.jpg",
+      "url": "https://littlesystemsstudio.github.io/games/moonstile/",
+      "publisher": { "@type": "Organization", "name": "Little Systems Studio", "url": "https://littlesystemsstudio.github.io/" }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../" aria-label="Little Systems Studio, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        <span>Little Systems<span class="brand-name-long"> Studio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../#products">Products</a></li>
+          <li><a href="../" aria-current="page">Games &amp; apps</a></li>
+          <li class="optional"><a href="../../#about">About</a></li>
+          <li class="optional"><a href="../../#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="crumbs wrap" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Games &amp; apps</a></li>
+        <li><span aria-current="page">Moonstile</span></li>
+      </ol>
+    </nav>
+
+    <section class="p-hero" aria-labelledby="p-title">
+      <div class="wrap">
+        <div>
+          <span class="status" data-status="in-review">Coming soon to the App Store</span>
+          <h1 id="p-title">Moonstile</h1>
+          <p class="subtitle">Moon Phases</p>
+          <p class="lede">Look up. Or, if it's cloudy, look here. Moonstile shows you the Moon as it is right now, over a quiet stretch of British countryside. No clutter, no horoscopes. Just the Moon, drawn properly, and the times that matter.</p>
+          <p class="note">Now in Apple's review for iPhone and iPad, and coming to Google Play for Android later. The App Store link goes here as soon as it's live.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#screens">See the app
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#features">How it works</a>
+          </div>
+          <ul class="tags" aria-label="Topics">
+            <li>iPhone and iPad</li><li>Moon phases</li><li>Reminders</li><li>Works offline</li><li>No account</li><li>Free with optional Premium</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="../../assets/img/games/moonstile/art-1200.webp"
+               srcset="../../assets/img/games/moonstile/art-640.webp 640w, ../../assets/img/games/moonstile/art-1200.webp 1200w, ../../assets/img/games/moonstile/art-1500.webp 1500w"
+               sizes="(min-width: 900px) 640px, 100vw" width="1500" height="1000" fetchpriority="high"
+               alt="Three phone screens from Moonstile: the calendar for December with every evening's Moon, tonight's waxing gibbous Moon over dark hills, and a thin crescent in a dusk sky.">
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <ul class="stats" aria-label="At a glance">
+        <li><b>12</b><span>months of events ahead</span></li>
+        <li><b>5</b><span>skies, two of them free</span></li>
+        <li><b>200</b><span>years of evenings with Premium</span></li>
+        <li><b>0</b><span>full-screen ads</span></li>
+      </ul>
+    </div>
+
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Screens</p>
+          <h2 id="screens-title">Tonight, and what's next</h2>
+          <p>The Moon over fields, hedges and old oaks, in a sky you can choose.</p>
+        </div>
+        <ul class="shots" tabindex="0" aria-label="Screenshots. Scroll sideways to see more.">
+          <li><figure><img src="../../assets/img/games/moonstile/shot-tonight.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Tonight: a waxing gibbous Moon, 85% lit, 11.7 days old and 368,000 km away, with the next full moon in 4 days."><figcaption>The Moon as it is right now</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/moonstile/shot-calendar.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The calendar for December 2026, with each evening's Moon and the supermoon on Christmas Eve chosen."><figcaption>A month at a glance</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/moonstile/shot-coming_up.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Coming up: reminders for full moons, then a list of the next full moons, quarters and supermoons."><figcaption>The next twelve months</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/moonstile/shot-crescent.webp" width="540" height="1200" loading="lazy" decoding="async" alt="A thin waxing crescent in the Dusk sky, over fields and old oaks."><figcaption>A young crescent at dusk</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/moonstile/shot-any_date.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Any date: the waxing crescent of Sunday 20 July 1969, in the Shoreline sky."><figcaption>Any evening from 1900 to 2100 (Premium)</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/moonstile/shot-skies.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Settings: which way up the Moon is, and five skies called Midnight, Dusk, Shoreline, Moorland and First light."><figcaption>Five skies, two of them free</figcaption></figure></li>
+        </ul>
+        <p class="shots-note">Captured from the app in development. Any date and the Shoreline, Moorland and First light skies come with Premium. The free version shows a small banner on Calendar and Coming up.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="features-title">The Moon, and the times that matter</h2>
+        </div>
+        <ul class="feature-grid">
+          <li class="card feature">
+            <span class="node" style="color:var(--yellow)" aria-hidden="true"></span>
+            <h3>Tonight's Moon</h3>
+            <p>Its phase at this very moment, how much of it is lit, how old it is and how far away, and how long until the next full moon and new moon. Drag across the sky to turn through the days and watch it change.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--coral)" aria-hidden="true"></span>
+            <h3>A year of what's coming</h3>
+            <p>New moons, full moons, quarters, supermoons, the Harvest Moon, the Hunter's Moon, Blue Moons and eclipses for the next twelve months, in your own time zone. The calendar shows every evening's Moon, a month at a time.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--teal)" aria-hidden="true"></span>
+            <h3>Notes when you want them</h3>
+            <p>Tap a bell for a note the evening before each full or new moon, when it happens, or both. Or set a reminder for any day to come, such as an hour before an eclipse. Nothing rings between 10 pm and 8 am unless you ask.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--violet)" aria-hidden="true"></span>
+            <h3>Right wherever you are</h3>
+            <p>South of the equator the Moon looks the other way up. Tell Moonstile which half of the world you're in and it turns the Moon over. It never asks for your location.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--blue)" aria-hidden="true"></span>
+            <h3>Checked against the real thing</h3>
+            <p>Everything is worked out on your device, so it works without the internet. Compared with the US Naval Observatory's tables, phase times are within a minute from 2000 to 2050, and eclipses were checked against NASA's catalogue from 1901 to 2100.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--green)" aria-hidden="true"></span>
+            <h3>Private by design</h3>
+            <p>No account and no location. Your choices and reminders stay on your device. Good to know: the app says roughly where in the world an eclipse can be seen, not whether you can see it from home. Never look at the Sun without proper eclipse glasses.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="ads" aria-labelledby="ads-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Free and Premium</p>
+          <h2 id="ads-title">Free, with one optional upgrade</h2>
+          <p>Premium is one payment of £2.99, with no subscription.</p>
+        </div>
+        <div class="two-col">
+          <div class="card plain-card">
+            <h3>Free</h3>
+            <ul>
+              <li>Tonight, the calendar and the next twelve months of events</li>
+              <li>Bells for full and new moons, and up to 3 reminders of your own at a time</li>
+              <li>The Midnight and Dusk skies</li>
+              <li>A small banner on Calendar and Coming up, and no full-screen ads</li>
+              <li>An optional short video opens the extra skies and Any date until midnight</li>
+              <li>On iPhone and iPad, ads are always non-personalised and the app never asks to track you. On Android, you choose the kind of ads in Settings</li>
+            </ul>
+          </div>
+          <div class="card plain-card">
+            <h3>Premium: £2.99, once</h3>
+            <ul>
+              <li>No banner</li>
+              <li>The Moon on any evening from 1900 to 2100, such as the night you were born</li>
+              <li>Three more skies: Shoreline, Moorland and First light</li>
+              <li>Bells for quarters, supermoons and eclipses</li>
+              <li>Up to 30 reminders of your own at a time</li>
+            </ul>
+            <p>One payment through the App Store or Google Play, with no subscription. If you reinstall, Restore purchases in Settings brings it back. You can also buy the developer a drink (£0.99), a thank-you tip that doesn't unlock anything.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="card contact-card">
+          <div>
+            <p class="eyebrow">Get in touch</p>
+            <h2 id="support-title">Questions, bugs or ideas?</h2>
+            <p>Email us about Moonstile. If something went wrong, tell us your phone or tablet model and what happened.</p>
+            <dl class="facts">
+              <dt>Platform</dt><dd>iPhone and iPad, coming soon to the App Store (it's in Apple's review now). Android later, on Google Play.</dd>
+              <dt>Price</dt><dd>Free, with a small banner on two pages. Premium is £2.99 once, with no subscription.</dd>
+              <dt>Account</dt><dd>None needed. Your choices and reminders stay on your device.</dd>
+              <dt>Privacy</dt><dd><a href="../../moonstile/privacy/">Moonstile privacy policy</a></dd>
+              <dt>Publisher</dt><dd>Little Systems Studio</dd>
+              <dt>AI use</dt><dd>Little Systems Studio developed this app with assistance from Claude (Anthropic), which helped with the code, the art, the sound, the tests and the documentation.</dd>
+            </dl>
+          </div>
+          <div class="contact-actions">
+            <div class="email">
+              <a href="mailto:lilsystemsstudio@gmail.com?subject=Moonstile">lilsystemsstudio@<wbr>gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="lilsystemsstudio@gmail.com" aria-describedby="copy-status">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="mailto:lilsystemsstudio@gmail.com?subject=Moonstile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Email about Moonstile
+            </a>
+            <p class="contact-note" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../../">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        Little Systems Studio
+      </a>
+      <ul>
+        <li><a href="../../#products">Products</a></li>
+        <li><a href="../">Games &amp; apps</a></li>
+        <li><a href="./">Moonstile</a></li>
+        <li><a href="../../moonstile/privacy/">Privacy policy</a></li>
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+      <p class="legal">© 2026 Little Systems Studio. App Store, iPhone and iPad are trademarks of Apple Inc. Google Play is a trademark of Google LLC. This site uses no cookies or tracking.</p>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Puddock: To-Do &amp; Habits · Little Systems Studio</title>
+  <meta name="description" content="A to-do list with a frog in it. Each thing you tick feeds your tadpole until it grows into a frog. To-dos, habits and kind streaks, coming soon to the App Store for iPhone and iPad.">
+  <link rel="canonical" href="https://littlesystemsstudio.github.io/games/puddock/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Little Systems Studio">
+  <meta property="og:title" content="Puddock: To-Do &amp; Habits">
+  <meta property="og:description" content="A to-do list with a frog in it. Tick things off, raise a frog. Coming soon to the App Store.">
+  <meta property="og:url" content="https://littlesystemsstudio.github.io/games/puddock/">
+  <meta property="og:image" content="https://littlesystemsstudio.github.io/assets/img/games/puddock/share-1200.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Three phone screens from Puddock: the list on a moonlit night, the list by day with a purple frog on its lily pad above the to-dos and habits, and the big pond full of grown frogs.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0D1119" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+
+  <link rel="preload" href="../../assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement, t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+      root.setAttribute("data-theme-resolved", t || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "Puddock: To-Do &amp; Habits",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "iOS, Android",
+      "description": "A calm to-do list and habit tracker: each thing you tick grows a mushroom, which your tadpole eats until it grows into a frog and moves to the big pond. Kind streaks, gentle reminders and no account.",
+      "image": "https://littlesystemsstudio.github.io/assets/img/games/puddock/share-1200.jpg",
+      "url": "https://littlesystemsstudio.github.io/games/puddock/",
+      "publisher": { "@type": "Organization", "name": "Little Systems Studio", "url": "https://littlesystemsstudio.github.io/" }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../" aria-label="Little Systems Studio, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        <span>Little Systems<span class="brand-name-long"> Studio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../#products">Products</a></li>
+          <li><a href="../" aria-current="page">Games &amp; apps</a></li>
+          <li class="optional"><a href="../../#about">About</a></li>
+          <li class="optional"><a href="../../#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="crumbs wrap" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Games &amp; apps</a></li>
+        <li><span aria-current="page">Puddock</span></li>
+      </ol>
+    </nav>
+
+    <section class="p-hero" aria-labelledby="p-title">
+      <div class="wrap">
+        <div>
+          <span class="status" data-status="in-review">Coming soon to the App Store</span>
+          <h1 id="p-title">Puddock</h1>
+          <p class="subtitle">To-Do &amp; Habits</p>
+          <p class="lede">A to-do list with a frog in it. Each thing you tick grows a mushroom, which your tadpole eats straight away. Over a week or two it grows legs, climbs out onto a lily pad and becomes a frog. Then it moves to the big pond, and you choose who to raise next.</p>
+          <p class="note">Now in Apple's review for iPhone and iPad, and coming to Google Play for Android later. The App Store link goes here as soon as it's live.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#screens">See the app
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#features">How it works</a>
+          </div>
+          <ul class="tags" aria-label="Topics">
+            <li>iPhone and iPad</li><li>To-do list</li><li>Habits</li><li>No account</li><li>Free with optional Premium</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="../../assets/img/games/puddock/art-1200.webp"
+               srcset="../../assets/img/games/puddock/art-640.webp 640w, ../../assets/img/games/puddock/art-1200.webp 1200w, ../../assets/img/games/puddock/art-1500.webp 1500w"
+               sizes="(min-width: 900px) 640px, 100vw" width="1500" height="1000" fetchpriority="high"
+               alt="Three phone screens from Puddock: the list on a moonlit night, the list by day with a purple frog on its lily pad above the to-dos and habits, and the big pond full of grown frogs.">
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <ul class="stats" aria-label="At a glance">
+        <li><b>2</b><span>kinds of thing on one list: to-dos and habits</span></li>
+        <li><b>12</b><span>kinds of frog, six of them free</span></li>
+        <li><b>8</b><span>colours and sixteen symbols</span></li>
+        <li><b>0</b><span>penalties for missing a day</span></li>
+      </ul>
+    </div>
+
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Screens</p>
+          <h2 id="screens-title">A big, clear list, and a pond</h2>
+          <p>The list comes first. The pond is the pretty part, and it follows your clock from day to night.</p>
+        </div>
+        <ul class="shots" tabindex="0" aria-label="Screenshots. Scroll sideways to see more.">
+          <li><figure><img src="../../assets/img/games/puddock/shot-today.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Today: Damson the purple frog on a lily pad, above to-dos such as Book the dentist and habits such as Practise the ukulele."><figcaption>Today's list, and your frog</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/puddock/shot-feeding.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Today after a tick: the frog opens its mouth for a mushroom, and Book the dentist moves to Done."><figcaption>Every tick grows a mushroom</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/puddock/shot-choosing.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Plum is all grown up and moving to the big pond, with two tadpoles to choose from: Custard Fern and Blue Teacup."><figcaption>Choose who to raise next</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/puddock/shot-big_pond.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The big pond with five grown frogs, a dragonfly and a moorhen, and 362 mushrooms eaten so far."><figcaption>A pond that fills up</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/puddock/shot-habit.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Changing a habit, Practise the ukulele: the days it comes back, then its colour and symbol."><figcaption>Habits on the days you choose</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/puddock/shot-night.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Today at night: the moon over the pond, with the list on a dark page."><figcaption>Night falls on the pond</figcaption></figure></li>
+        </ul>
+        <p class="shots-note">Captured from the app in development. The lists, names and dates are examples, and the free version's small banner in the big pond isn't shown.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="features-title">Tick things off, raise a frog</h2>
+        </div>
+        <ul class="feature-grid">
+          <li class="card feature">
+            <span class="node" style="color:var(--yellow)" aria-hidden="true"></span>
+            <h3>One list, two kinds of thing</h3>
+            <p>To-dos for things you do once, and habits for every day or only the days you choose. Hold a task to move it. Type in any language, with emoji, and pick from eight colours and sixteen symbols.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--coral)" aria-hidden="true"></span>
+            <h3>Nothing bad ever happens</h3>
+            <p>If you miss a day, your frog doesn't get hungry, sad or cross. It has a nap, and it's pleased to see you when you come back. Miss one day and a streak only pauses, and your best run is always kept.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--teal)" aria-hidden="true"></span>
+            <h3>A pond that fills up</h3>
+            <p>Raise frogs with buttons, stripes, teacup rings and fern leaves, and keep every one, with its name and the dates it lived with you. A dragonfly, a newt, a moorhen and more move in as you go.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--violet)" aria-hidden="true"></span>
+            <h3>Reminders, if you want them</h3>
+            <p>One gentle reminder a day, or one for any to-do or habit. Hide the names, so a reminder never shows your list to the room. The app asks for permission only when you set one.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--blue)" aria-hidden="true"></span>
+            <h3>A history you control</h3>
+            <p>See what you did on any day. Select tasks and delete them, or clear the whole history. Your list, streaks and frogs stay. Your day can end as late as 4 am, for night owls.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--green)" aria-hidden="true"></span>
+            <h3>Your words are yours</h3>
+            <p>Everything you type stays on your device. There's no account, and your lists are never sent anywhere. They're left out of backups too, so nobody can get them back if you lose your device.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="ads" aria-labelledby="ads-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Free and Premium</p>
+          <h2 id="ads-title">Free, and complete</h2>
+          <p>As many to-dos, habits and reminders as you like. Premium is one payment of £2.99, with no subscription.</p>
+        </div>
+        <div class="two-col">
+          <div class="card plain-card">
+            <h3>Free</h3>
+            <ul>
+              <li>Everything on your list, with no limits</li>
+              <li>Six kinds of frog to raise</li>
+              <li>30 days of history</li>
+              <li>A small banner in the big pond and in History, never on your list, and no full-screen ads</li>
+              <li>One optional video a day to see fireflies over the pond</li>
+              <li>On iPhone and iPad, ads are always non-personalised and the app never asks to track you. On Android, you choose the kind of ads in Settings</li>
+            </ul>
+          </div>
+          <div class="card plain-card">
+            <h3>Premium: £2.99, once</h3>
+            <ul>
+              <li>No banner</li>
+              <li>Six more kinds of frog</li>
+              <li>Three more ponds</li>
+              <li>Your history from further back than 30 days</li>
+              <li>Fireflies whenever you like</li>
+            </ul>
+            <p>One payment through the App Store or Google Play, with no subscription. If you reinstall, Restore purchases in Settings brings it back. You can also buy the developer a drink (£0.99), a thank-you tip that doesn't unlock anything.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="card contact-card">
+          <div>
+            <p class="eyebrow">Get in touch</p>
+            <h2 id="support-title">Questions, bugs or ideas?</h2>
+            <p>Email us about Puddock. If something went wrong, tell us your phone or tablet model and what happened.</p>
+            <dl class="facts">
+              <dt>Platform</dt><dd>iPhone and iPad, coming soon to the App Store (it's in Apple's review now). Android later, on Google Play.</dd>
+              <dt>Price</dt><dd>Free, with a small banner in the big pond and in History. Premium is £2.99 once, with no subscription.</dd>
+              <dt>Account</dt><dd>None needed. Everything you type stays on your device.</dd>
+              <dt>Privacy</dt><dd><a href="../../puddock/privacy/">Puddock privacy policy</a></dd>
+              <dt>Publisher</dt><dd>Little Systems Studio</dd>
+              <dt>AI use</dt><dd>Little Systems Studio developed this app with assistance from Claude (Anthropic), which helped with the code, the art, the sound, the tests and the documentation.</dd>
+            </dl>
+          </div>
+          <div class="contact-actions">
+            <div class="email">
+              <a href="mailto:lilsystemsstudio@gmail.com?subject=Puddock">lilsystemsstudio@<wbr>gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="lilsystemsstudio@gmail.com" aria-describedby="copy-status">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="mailto:lilsystemsstudio@gmail.com?subject=Puddock">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Email about Puddock
+            </a>
+            <p class="contact-note" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../../">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        Little Systems Studio
+      </a>
+      <ul>
+        <li><a href="../../#products">Products</a></li>
+        <li><a href="../">Games &amp; apps</a></li>
+        <li><a href="./">Puddock</a></li>
+        <li><a href="../../puddock/privacy/">Privacy policy</a></li>
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+      <p class="legal">© 2026 Little Systems Studio. App Store, iPhone and iPad are trademarks of Apple Inc. Google Play is a trademark of Google LLC. This site uses no cookies or tracking.</p>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

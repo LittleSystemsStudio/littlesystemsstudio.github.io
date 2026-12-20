@@ -24,6 +24,8 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `slip-road/privacy/`, `mown/privacy/`, `teatime-sudoku/privacy/` | Their privacy policies. Each game links to its exact URL, so never move them |
 | `slip-road/index.html`, `mown/index.html`, `teatime-sudoku/index.html` | Short addresses that redirect to each game's page |
 | `games/seaside-stacks/index.html` | The Seaside Stacks game page (also its support page). Its privacy policy is at `seaside-stacks/privacy/` |
+| `games/moonstile/index.html`, `moonstile/privacy/`, `moonstile/index.html` | The Moonstile app page (also its support page), its privacy policy (the app links to this exact URL, so never move it) and a short address that redirects to the app page |
+| `games/puddock/index.html`, `puddock/privacy/`, `puddock/index.html` | The Puddock app page (also its support page), its privacy policy (the app links to this exact URL, so never move it) and a short address that redirects to the app page |
 | `games/updraught/index.html`, `updraught/privacy/`, `updraught/index.html` | The Updraught game page (also its support page), its privacy policy (the game links to this exact URL, so never move it) and a short address that redirects to the game page |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
@@ -47,14 +49,12 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 Games and apps share the Games & apps tab (its address stays `games/`).
 
 1. Make its art (3:2, saved as WebP at 1500×1000, 1200×800 and 640×427), a 1200×630 `share-1200.jpg`, and phone
-   screenshots at 540×1200 as WebP, all in `assets/img/games/<id>/`. They're made from the app's own store
-   screenshots with `make_images.py`, which is kept outside this repo. If the game only has 1080×1920 (9:16) store
-   screenshots, make them with `--aspect 9:16` (540×960, so nothing is cropped) and give the page's screenshot list
-   `class="shots is-9x16"` and `height="960"`, as Slip Road, Mown, Teatime Sudoku and Seaside Stacks do.
-2. Add an entry to `assets/js/products.js` with `kind: "game"` or `kind: "app"` and `page: "games/<id>/"`.
-3. Copy `games/lamplit-car-park/` (a game) or `games/bloomhour/` (an app) to `games/<id>/` and rewrite it. A game's
-   JSON-LD uses `"@type": ["VideoGame", "MobileApplication"]` with `GameApplication`; an app's uses `MobileApplication`
-   with one of the `applicationCategory` values Google supports.
+   screenshots at 540×1200 as WebP, all in `assets/img/games/<id>/`. `site_images.py`, kept outside this repo, makes
+   them from 1206×2622 screenshots.
+2. Write the page's text in `game_pages.py`, also kept outside this repo, and run it. It writes `games/<id>/index.html`,
+   the `products.js` entry, the short address at `<id>/`, the `sitemap.xml` entry and the privacy page's links back.
+   Honeystone's and Updraught's pages are edited by hand.
+3. Add the page to the plain list in `games/index.html` (the `noscript` text and the footer).
 4. If it has a privacy policy, publish it at `<id>/privacy/index.html` (copy `bloomhour/privacy/`, or make it with
    `privacy_md_to_html.py`, which copies `honeystone/privacy/`), link it from the page's support card and footer, and
    add `<id>/index.html` redirecting to `games/<id>/` (copy `bloomhour/index.html`). The privacy page's breadcrumb and
