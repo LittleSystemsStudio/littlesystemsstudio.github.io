@@ -75,9 +75,9 @@ window.PRODUCTS = [
     platform: "iPhone and iPad game",
     summary:
       "Your marigold car is boxed in. Slide the other cars and vans out of the way and drive out into the night. 150 levels, stars for the fewest moves and a new daily puzzle.",
-    status: "in-review",
-    statusText: "Coming soon to the App Store",
-    storeUrl: null,
+    status: "available",
+    statusText: "On the App Store",
+    storeUrl: "https://apps.apple.com/app/id6848133729",
     page: "games/lamplit-car-park/",
     image: "assets/img/games/lamplit-car-park/art-1200.webp",
     imageSmall: "assets/img/games/lamplit-car-park/art-640.webp",
