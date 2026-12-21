@@ -165,9 +165,9 @@ window.PRODUCTS = [
     platform: "iPhone and iPad game",
     summary:
       "Catch each customer's order in the right order on a wobbly stack, at five food stalls on a British seaside pier. 60 shifts, a Daily Special and Rush Hour.",
-    status: "in-review",
-    statusText: "Coming soon to the App Store",
-    storeUrl: null,
+    status: "available",
+    statusText: "On the App Store",
+    storeUrl: "https://apps.apple.com/app/id6848136731",
     page: "games/seaside-stacks/",
     image: "assets/img/games/seaside-stacks/art-1200.webp",
     imageSmall: "assets/img/games/seaside-stacks/art-640.webp",
