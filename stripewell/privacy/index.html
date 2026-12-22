@@ -84,9 +84,9 @@
           <ul>
             <li>You don't need an account, and the game works offline.</li>
             <li><strong>Your lawns, stars, times, stats and settings stay on your device.</strong> We never receive them.</li>
-            <li><strong>Ads:</strong> the free version shows a banner at the bottom of the screen, a full-screen ad after every third go, and optional videos you can choose to watch to keep mowing after a bump or for another go at the daily lawn. They come from LevelPlay (by Unity) and its ad partners. <strong>On iPhone and iPad, ads are always non-personalised</strong>, and the game never asks to track you. On Android, ads are non-personalised unless you choose personalised ads in Settings &rsaquo; Ad choices.</li>
+            <li><strong>Ads:</strong> the free version shows a banner at the bottom of the screen, now and then a full-screen ad between goes (none in your first five minutes of play), and optional videos you can choose to watch to keep mowing after a bump or for another go at the daily lawn. They come from LevelPlay (by Unity) and its ad partners. <strong>On iPhone and iPad, ads are always non-personalised</strong>, and the game never asks to track you. On Android, ads are non-personalised unless you choose personalised ads in Settings &rsaquo; Ad choices.</li>
             <li><strong>Purchases:</strong> the "Complete Pack" and an optional "Buy the developer a drink" tip are sold through the App Store on iPhone and iPad and Google Play on Android, using Unity IAP.</li>
-            <li><strong>Daily leaderboard:</strong> the game signs in anonymously to Unity Gaming Services. They receive an anonymous player ID, a made-up player name and the time of your best finished go at each day's daily lawn. You can delete this player in Settings.</li>
+            <li><strong>Daily leaderboard:</strong> the game signs in anonymously to Unity Gaming Services. They receive an anonymous player ID, a made-up player name and your best go at each day's daily lawn: its time, or, before you finish that day's lawn, how many squares you mowed. You can delete this player in Settings.</li>
             <li><strong>No analytics of our own, no chat and no notifications.</strong></li>
             <li><strong>Deleting your data:</strong> see <a href="#deleting-your-data">section 7</a>.</li>
           </ul>
@@ -96,20 +96,21 @@
           <p>The game saves these on your device only. We never receive them:</p>
           <ul>
             <li>for each lawn you've played: its stars, your best time, how many times you've finished it and how many goes you've had;</li>
-            <li>your daily lawn results for the last 40 days (goes used and granted, best time, whether you finished), your daily streak;</li>
+            <li>your daily lawn results for the last 40 days (goes used and granted, best time, the most squares mown in a go that didn't finish, whether you finished), your daily streak;</li>
             <li>your stats (goes, lawns mown, squares mown, bumps, animals startled, Keep mowing used, time on the mower, daily lawns mown, streaks);</li>
             <li>settings (music, sounds, vibration, reduced motion, paw prints, whether you've seen How to play and each ground's card);</li>
             <li>your ad choice and when you made it (Android only);</li>
+            <li>for timing full-screen ads: how long you've played in all, how long you'd played at the last full-screen ad, and how many goes since;</li>
             <li>whether you own the Complete Pack, the store order numbers of recent purchases (so an order is never added twice) and when the store last confirmed them;</li>
             <li>how many drinks you've bought the developer, when you last did, and the store order numbers of your last 50;</li>
-            <li>for the daily leaderboard: a time waiting to be sent, the last time the board accepted, the days whose final place is still to be checked, your best finishing place and which board notices you've read. Unity's sign-in software also keeps your anonymous player signed in, so you keep the same player and name. If you've deleted your leaderboard player, the game remembers that instead.</li>
+            <li>for the daily leaderboard: a score (a time or a number of squares) waiting to be sent, the last score the board accepted, the days whose final place is still to be checked, your best finishing place and which board notices you've read. Unity's sign-in software also keeps your anonymous player signed in, so you keep the same player and name. If you've deleted your leaderboard player, the game remembers that instead.</li>
           </ul>
           <p>Settings &rsaquo; Reset progress forgets every lawn mown, every star and time, the daily results and the stats. Settings, purchases, your drinks, your ad choice and the leaderboard record on your device stay, and it doesn't remove anything from the online board. To remove everything, uninstall the app.</p>
           <h2 id="ads">2. Ads (LevelPlay by Unity, and its ad partners)</h2>
           <p>The free version shows:</p>
           <ul>
             <li>a <strong>banner</strong> at the bottom of the screen, in its own strip below the game;</li>
-            <li>a <strong>full-screen ad</strong> after every third go (finished, bumped or left), at least a minute apart, never in the middle of a go and never straight after a go in which you watched a video;</li>
+            <li>a <strong>full-screen ad</strong> at the end of a go (finished, bumped or left), never in the middle of one. None comes in your first five minutes of play. After that, one comes once five goes have passed since the last, or five minutes of play, whichever is sooner, at least a minute apart, and never straight after a go in which you watched a video;</li>
             <li>an optional <strong>video</strong> you choose to watch to keep mowing after a bump, once a go. Nothing plays unless you tap Keep mowing;</li>
             <li>an optional <strong>video</strong> you choose to watch for another go at the daily lawn. Your first go each day is free.</li>
           </ul>
@@ -144,18 +145,18 @@
           <h2 id="leaderboard">4. The daily leaderboard (Unity Gaming Services)</h2>
           <p>The daily lawn has an online leaderboard run by <strong>Unity Gaming Services</strong> (Unity Authentication and Unity Leaderboards). Unity runs it for us as our service provider (processor).</p>
           <ul>
-            <li><strong>No sign-up.</strong> When the game starts with a connection, Unity signs you in anonymously, so the game can show today's board and your place. If you've deleted your leaderboard player, it doesn't sign in again until you open the leaderboard or finish a new daily lawn. Unity creates a random <strong>player ID</strong> and a made-up <strong>player name</strong>. You never type a name, and we don't ask for your name, email or any other account.</li>
-            <li><strong>What is sent:</strong> your player ID, your made-up name, and the <strong>time</strong> of your best finished go at each day's daily lawn (sent whenever you beat your best that day). A go that ends in a bump is never sent. Unity also records when it arrived, and processes standard technical data such as your IP address, from which an approximate location can be worked out.</li>
-            <li><strong>Who sees it:</strong> other players see your made-up name and time on that day's board. We can see the board in the Unity dashboard.</li>
+            <li><strong>No sign-up.</strong> When the game starts with a connection, Unity signs you in anonymously, so the game can show today's board and your place. If you've deleted your leaderboard player, it doesn't sign in again until you open the leaderboard or play a new daily lawn. Unity creates a random <strong>player ID</strong> and a made-up <strong>player name</strong>. You never type a name, and we don't ask for your name, email or any other account.</li>
+            <li><strong>What is sent:</strong> your player ID, your made-up name, and your <strong>best go</strong> at each day's daily lawn, sent whenever you beat your best that day: the <strong>time</strong> of a finished lawn, or, until you finish that day's lawn, the <strong>number of squares</strong> you mowed in a go that ended early. Any finished time ranks above any number of squares. Unity also records when it arrived, and processes standard technical data such as your IP address, from which an approximate location can be worked out.</li>
+            <li><strong>Who sees it:</strong> other players see your made-up name and your time (or squares mowed) on that day's board. We can see the board in the Unity dashboard.</li>
             <li><strong>How long:</strong> the board resets every day at about 00:00 UTC. Unity keeps the closed boards as archives (the game reads your final place from them), and keeps your anonymous player until it's deleted.</li>
             <li><strong>Deleting your player:</strong> in <strong>Settings &rsaquo; Delete my leaderboard player</strong>.
             <ul>
-              <li>It deletes your anonymous player at Unity straight away, and your best daily finish and any time waiting to be sent from your device. It needs a connection; if it doesn't work, nothing changes and you can try again.</li>
-              <li>It doesn't delete times you've already sent. Today's stays on the leaderboard until it resets at about 00:00 UTC, and the closed boards that Unity keeps still hold your made-up name and time. To ask us to remove those, see <a href="#deleting-your-data">section 7</a>.</li>
+              <li>It deletes your anonymous player at Unity straight away, and your best daily finish and any score waiting to be sent from your device. It needs a connection; if it doesn't work, nothing changes and you can try again.</li>
+              <li>It doesn't delete scores you've already sent. Today's stays on the leaderboard until it resets at about 00:00 UTC, and the closed boards that Unity keeps still hold your made-up name and score. To ask us to remove those, see <a href="#deleting-your-data">section 7</a>.</li>
               <li>Your lawns, stars, stats, settings and purchases stay.</li>
-              <li>Opening the leaderboard, or finishing a new daily lawn, makes a new anonymous player.</li>
+              <li>Opening the leaderboard, or playing a new daily lawn, makes a new anonymous player.</li>
             </ul></li>
-            <li><strong>Without a connection:</strong> your time waits on your device and is sent the next time you open the game that same day (UTC). If the day ends first, it isn't sent.</li>
+            <li><strong>Without a connection:</strong> your score waits on your device and is sent the next time you open the game that same day (UTC). If the day ends first, it isn't sent.</li>
             <li><strong>Account notices:</strong> if Unity ever takes action on your player, the game shows Unity's notice. This is required by the EU Digital Services Act.</li>
           </ul>
           <h2 id="children">5. Children</h2>
