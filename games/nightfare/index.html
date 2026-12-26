@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NightFare: Taxi Lane Hop · Little Systems Studio</title>
+  <meta name="description" content="Hop your taxi from lane to lane along a seaside town at night. Pick up fares at the kerb, dodge the traffic and watch for roadworks. On the App Store for iPhone and iPad.">
+  <link rel="canonical" href="https://littlesystemsstudio.github.io/games/nightfare/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Little Systems Studio">
+  <meta property="og:title" content="NightFare: Taxi Lane Hop">
+  <meta property="og:description" content="Hop the lanes. Pick up fares. A one-tap taxi game along the sea front at night. On the App Store.">
+  <meta property="og:url" content="https://littlesystemsstudio.github.io/games/nightfare/">
+  <meta property="og:image" content="https://littlesystemsstudio.github.io/assets/img/games/nightfare/share-1200.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Three phone screens from NightFare: the menu over the sea front at night, a cream and teal cab driving up to someone waving under a street lamp, and a pink-and-white striped cab in five lanes of traffic.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0D1119" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+
+  <link rel="preload" href="../../assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement, t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
+      root.setAttribute("data-theme-resolved", t || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["VideoGame", "MobileApplication"],
+      "name": "NightFare: Taxi Lane Hop",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS, Android",
+      "gamePlatform": ["iPhone", "iPad", "Android"],
+      "genre": ["Arcade", "Casual"],
+      "description": "A one-tap taxi game along a British sea front at night: the cab drives on by itself, and each tap or swipe hops it one whole lane. Pick up fares at the kerb, dodge the traffic, watch for roadworks and take on a new Daily Shift every day.",
+      "image": "https://littlesystemsstudio.github.io/assets/img/games/nightfare/share-1200.jpg",
+      "url": "https://littlesystemsstudio.github.io/games/nightfare/",
+      "publisher": { "@type": "Organization", "name": "Little Systems Studio", "url": "https://littlesystemsstudio.github.io/" }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../" aria-label="Little Systems Studio, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        <span>Little Systems<span class="brand-name-long"> Studio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../#products">Products</a></li>
+          <li><a href="../" aria-current="page">Games &amp; apps</a></li>
+          <li class="optional"><a href="../../#about">About</a></li>
+          <li class="optional"><a href="../../#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="crumbs wrap" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Games &amp; apps</a></li>
+        <li><span aria-current="page">NightFare</span></li>
+      </ol>
+    </nav>
+
+    <section class="p-hero" aria-labelledby="p-title">
+      <div class="wrap">
+        <div>
+          <span class="status" data-status="available">On the App Store</span>
+          <h1 id="p-title">NightFare</h1>
+          <p class="subtitle">Taxi Lane Hop</p>
+          <p class="lede">It's the night shift on the sea front. The lamps are lit, the chip shop's still open, and people are waving for a taxi. Your cab drives on by itself and gets faster as the night goes on. Tap or swipe, and it hops one whole lane, straight away.</p>
+          <p class="note">Out now for iPhone and iPad, and coming to Google Play for Android later.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://apps.apple.com/app/id6850621155">Get it on the App Store</a>
+            <a class="btn btn-ghost" href="#screens">See the game
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <ul class="tags" aria-label="Topics">
+            <li>iPhone and iPad</li><li>One tap</li><li>Daily leaderboard</li><li>Plays offline</li><li>Free with optional ads</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="../../assets/img/games/nightfare/art-1200.webp"
+               srcset="../../assets/img/games/nightfare/art-640.webp 640w, ../../assets/img/games/nightfare/art-1200.webp 1200w, ../../assets/img/games/nightfare/art-1500.webp 1500w"
+               sizes="(min-width: 900px) 640px, 100vw" width="1500" height="1000" fetchpriority="high"
+               alt="Three phone screens from NightFare: the menu over the sea front at night, a cream and teal cab driving up to someone waving under a street lamp, and a pink-and-white striped cab in five lanes of traffic.">
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <ul class="stats" aria-label="At a glance">
+        <li><b>5</b><span>lanes when the road is at its widest</span></li>
+        <li><b>6</b><span>cabs to open</span></li>
+        <li><b>1</b><span>new Daily Shift, every day</span></li>
+        <li><b>0</b><span>sign-ups needed</span></li>
+      </ul>
+    </div>
+
+    <section class="section" id="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Screens</p>
+          <h2 id="screens-title">The sea front after dark</h2>
+          <p>Street lamps along the promenade, striped awnings, the night bus and the milk float, and a road that never stays the same.</p>
+        </div>
+        <ul class="shots" tabindex="0" aria-label="Screenshots. Scroll sideways to see more.">
+          <li><figure><img src="../../assets/img/games/nightfare/shot-fares.webp" width="540" height="1200" loading="lazy" decoding="async" alt="A cream and teal cab in the left lane, driving up to someone waving under a street lamp, with the words +125 tip run 2."><figcaption>Drive by the kerb to pick up fares</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/nightfare/shot-roadworks.webp" width="540" height="1200" loading="lazy" decoding="async" alt="A sign says Roadworks ahead, right lane closed, with arrows on the road pointing left and cones ahead."><figcaption>Signs always warn you first</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/nightfare/shot-five_lanes.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Five lanes of traffic, with two long buses side by side, a white van and someone waving on the left kerb."><figcaption>Up to five lanes, buses and all</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/nightfare/shot-bump.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The end of a shift: Bump! Another car. 3,262 points, 0.91 miles and 9 fares, with Drive again and Menu buttons."><figcaption>One bump ends the shift</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/nightfare/shot-cabs.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The Cabs page: Harbour Cab, Black Cab, Seaside Rock, Electric Cab, Vintage Cab and the top of Midnight Cab."><figcaption>Six cabs to open</figcaption></figure></li>
+          <li><figure><img src="../../assets/img/games/nightfare/shot-daily_shift.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The Daily Shift page: everyone drives the same road today, your first go is free, and you're on a 3-day streak."><figcaption>A new Daily Shift every day</figcaption></figure></li>
+        </ul>
+        <p class="shots-note">Captured from the game in development, without the ad banner.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it plays</p>
+          <h2 id="features-title">One tap, one lane</h2>
+        </div>
+        <ul class="feature-grid">
+          <li class="card feature">
+            <span class="node" style="color:var(--yellow)" aria-hidden="true"></span>
+            <h3>Tap to hop a lane</h3>
+            <p>Tap the left or right side of the screen, or swipe, and the cab hops one whole lane, straight away. There's no steering and no wobble, and it plays with one hand or two thumbs.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--coral)" aria-hidden="true"></span>
+            <h3>Pick up fares</h3>
+            <p>People wave from the kerb on both sides of the road. Drive past them in the lane beside the kerb to pick them up. Fare after fare, the tips grow. Miss one and they start again.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--teal)" aria-hidden="true"></span>
+            <h3>Three to five lanes</h3>
+            <p>Roadworks close a lane with cones and barriers, the road ends at the kerb, and new lanes open up. Signs and arrows always warn you first.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--violet)" aria-hidden="true"></span>
+            <h3>Don't bump anything</h3>
+            <p>Overtake cars, vans, the night bus and the milk float, and get past parked vans, a bus at its stop and the odd broken-down car. The cab gets faster the further you go, and one bump ends the shift.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--blue)" aria-hidden="true"></span>
+            <h3>The Daily Shift</h3>
+            <p>One road a day, the same for everyone: the same traffic, the same roadworks, the same fares. Your best score of the day goes on the leaderboard. The first go is free, and you can have as many more as you like for a short video each.</p>
+          </li>
+          <li class="card feature">
+            <span class="node" style="color:var(--green)" aria-hidden="true"></span>
+            <h3>Six cabs, and plays offline</h3>
+            <p>Start in the Harbour Cab and open five more as you drive, from a classic Black Cab to the pink-and-white Seaside Rock. They all drive the same; they just look different. Only ads, purchases and the leaderboard need a connection.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="ads" aria-labelledby="ads-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Free, with ads</p>
+          <h2 id="ads-title">Free to play, with ads you can remove</h2>
+          <p>Every cab and the Daily Shift are in the free version. Remove ads is one payment of £2.99, with no subscription.</p>
+        </div>
+        <div class="two-col">
+          <div class="card plain-card">
+            <h3>Free</h3>
+            <ul>
+              <li>A small banner along the bottom of the screen, in its own strip</li>
+              <li>A full-screen ad may appear after every third shift, never in the middle of one</li>
+              <li>Optional short videos: keep driving after a bump, once a shift, or have another go at the Daily Shift. Nothing plays unless you choose it</li>
+              <li>On iPhone and iPad, ads are always non-personalised and the game never asks to track you. On Android, you choose the kind of ads in Settings</li>
+            </ul>
+          </div>
+          <div class="card plain-card">
+            <h3>Remove ads: £2.99, once</h3>
+            <ul>
+              <li>No banner</li>
+              <li>No full-screen ads</li>
+              <li>Keep driving, and extra Daily Shift goes, without a video</li>
+            </ul>
+            <p>One payment through the App Store or Google Play, with no subscription. If you reinstall, Restore purchases in Settings brings it back. You can also buy the developer a drink (£0.99), a thank-you tip that doesn't unlock anything.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="card contact-card">
+          <div>
+            <p class="eyebrow">Get in touch</p>
+            <h2 id="support-title">Questions, bugs or ideas?</h2>
+            <p>Email us about NightFare. If something went wrong, tell us your phone or tablet model and what happened.</p>
+            <dl class="facts">
+              <dt>Platform</dt><dd>iPhone and iPad, on the App Store. Android later, on Google Play.</dd>
+              <dt>Price</dt><dd>Free, with ads. Remove ads is £2.99 once, with no subscription.</dd>
+              <dt>Account</dt><dd>None needed. Your scores, cabs and stats stay on your device. The daily leaderboard gives you a made-up name automatically, and you can delete your leaderboard player in Settings.</dd>
+              <dt>Privacy</dt><dd><a href="../../nightfare/privacy/">NightFare privacy policy</a></dd>
+              <dt>Publisher</dt><dd>Little Systems Studio</dd>
+              <dt>AI use</dt><dd>Little Systems Studio developed this game with assistance from Claude (Anthropic), which helped with the code, the art, the sound, the tests and the documentation.</dd>
+            </dl>
+          </div>
+          <div class="contact-actions">
+            <div class="email">
+              <a href="mailto:lilsystemsstudio@gmail.com?subject=NightFare">lilsystemsstudio@<wbr>gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="lilsystemsstudio@gmail.com" aria-describedby="copy-status">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="mailto:lilsystemsstudio@gmail.com?subject=NightFare">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Email about NightFare
+            </a>
+            <p class="contact-note" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../../">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 15.5V23.5M16.5 29H24.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><circle cx="11" cy="10" r="4.6" fill="#FF6B5E"/><circle cx="11" cy="29" r="6.2" fill="#4DE6CC"/><circle cx="30" cy="29" r="4.6" fill="#FFD94D"/></svg>
+        Little Systems Studio
+      </a>
+      <ul>
+        <li><a href="../../#products">Products</a></li>
+        <li><a href="../">Games &amp; apps</a></li>
+        <li><a href="./">NightFare</a></li>
+        <li><a href="../../nightfare/privacy/">Privacy policy</a></li>
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#contact">Contact</a></li>
+      </ul>
+      <p class="legal">© 2026 Little Systems Studio. App Store, iPhone and iPad are trademarks of Apple Inc. Google Play is a trademark of Google LLC. This site uses no cookies or tracking.</p>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

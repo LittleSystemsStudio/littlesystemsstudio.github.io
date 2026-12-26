@@ -27,6 +27,7 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `games/moonstile/index.html`, `moonstile/privacy/`, `moonstile/index.html` | The Moonstile app page (also its support page), its privacy policy (the app links to this exact URL, so never move it) and a short address that redirects to the app page |
 | `games/puddock/index.html`, `puddock/privacy/`, `puddock/index.html` | The Puddock app page (also its support page), its privacy policy (the app links to this exact URL, so never move it) and a short address that redirects to the app page |
 | `games/updraught/index.html`, `updraught/privacy/`, `updraught/index.html` | The Updraught game page (also its support page), its privacy policy (the game links to this exact URL, so never move it) and a short address that redirects to the game page |
+| `games/nightfare/index.html`, `games/branch-line-patience/index.html`, `games/dewdrop-spider/index.html` | The NightFare, Branch Line Patience and Dewdrop Spider game pages (also their support pages). Each privacy policy is at `<id>/privacy/` (the game links to that exact URL, so never move it), and `<id>/index.html` is a short address that redirects to the game page |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
