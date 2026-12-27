@@ -235,6 +235,7 @@ kbd {
   white-space: nowrap;
 }
 .brand svg { width: 30px; height: 30px; flex: none; }
+.brand img { width: 34px; height: 34px; flex: none; border-radius: 50%; }
 .brand:hover { text-decoration: none; }
 
 .site-nav { margin-left: auto; }
@@ -286,6 +287,7 @@ kbd {
   .site-header .wrap { gap: 6px; }
   .brand { gap: 8px; font-size: 15px; }
   .brand svg { width: 26px; height: 26px; }
+  .brand img { width: 30px; height: 30px; }
   .site-nav ul { gap: 0; }
   .site-nav a { padding: 8px 6px; }
   .site-header .brand > span { width: min-content; white-space: normal; line-height: 1.15; }
@@ -586,6 +588,7 @@ kbd {
 .site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 28px; }
 .site-footer .brand { font-size: 15px; color: var(--ink-2); }
 .site-footer .brand svg { width: 24px; height: 24px; }
+.site-footer .brand img { width: 28px; height: 28px; }
 .site-footer ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--ink); }
@@ -798,6 +801,22 @@ td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .page-head h1 { font-size: clamp(38px, 4.8vw, 56px); letter-spacing: -0.035em; }
 .page-head p { max-width: 40em; margin-top: 16px; color: var(--ink-2); font-size: 18px; }
 .page-head + .section { padding-top: clamp(32px, 4vw, 48px); }
+
+/* The studio's logo on the games page. The planets come up from behind the hill once, when the page opens. */
+.page-head-logo .wrap { display: grid; grid-template-columns: minmax(0, 1fr) clamp(260px, 30vw, 360px); align-items: center; gap: clamp(28px, 5vw, 64px); }
+.studio-logo { display: block; width: 100%; height: auto; overflow: visible; }
+.studio-logo-name { fill: var(--ink); }
+.studio-logo-studio { fill: #E6A3B4; }
+:root[data-theme-resolved="light"] .studio-logo-studio { fill: #9A3F6C; }
+@keyframes sg0{from{transform:rotate(-189deg)}}
+.sg0{transform-origin:200px 226px;animation:sg0 3.4s cubic-bezier(0.25, 0.55, 0.3, 1) .3s backwards}
+@keyframes sg1{from{transform:rotate(-93deg)}}
+.sg1{transform-origin:200px 226px;animation:sg1 3.4s cubic-bezier(0.25, 0.55, 0.3, 1) .3s backwards}
+@media (prefers-reduced-motion:reduce){.sg0,.sg1{animation:none}}
+@media (max-width: 800px) {
+  .page-head-logo .wrap { grid-template-columns: minmax(0, 1fr); }
+  .page-head-logo .studio-logo { order: -1; width: min(260px, 70vw); margin: 0 auto; }
+}
 
 /* Phone screenshots: a row that scrolls sideways on small screens. */
 .shots {
