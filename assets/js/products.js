@@ -266,6 +266,24 @@ window.PRODUCTS = [
     tags: ["iPhone and iPad", "Spider solitaire", "Daily leaderboard", "Free with optional ads"],
   },
   {
+    id: "reef-kraken",
+    kind: "game",
+    name: "Reef Kraken",
+    subtitle: "Sink the Trawlers",
+    platform: "iPhone and iPad game",
+    summary:
+      "Out past the reef, the fishing fleet is at work, and something huge is waking in the deep. Be the kraken: sink the boats, tear the nets and free every animal they've caught.",
+    status: "available",
+    statusText: "On the App Store",
+    storeUrl: "https://apps.apple.com/app/id6849998704",
+    page: "games/reef-kraken/",
+    image: "assets/img/games/reef-kraken/art-1200.webp",
+    imageSmall: "assets/img/games/reef-kraken/art-640.webp",
+    imageAlt:
+      "Three phone screens from Reef Kraken: the kraken pulling a dolphin net open, a Fury Run with green boats and a drifting heart, and the kraken wrapping its tentacles round a blue trawler.",
+    tags: ["iPhone and iPad", "Landscape", "Daily leaderboard", "Free with optional ads"],
+  },
+  {
     id: "updraught",
     kind: "game",
     name: "Updraught",
