@@ -89,6 +89,7 @@
               <li><strong>Ads:</strong> the game shows ads from LevelPlay (by Unity) and its ad partners. They use device identifiers, your approximate location and how you interact with ads to show and measure ads. On Android you choose personalised or non-personalised ads, and you can change this at any time in Settings. <strong>On iPhone and iPad, ads are always non-personalised</strong>, and the game never asks to track you.</li>
               <li><strong>Purchases:</strong> Google Play handles them on Android and the App Store on iPhone and iPad, through Unity IAP.</li>
               <li><strong>Leaderboards:</strong> they use Unity Gaming Services. They receive an anonymous player ID, a made-up player name and your best daily tower score. Each daily score you send is also shown, with your made-up name, on a weekly, a monthly and an all-time board, where your best counts. On iPhone and iPad you can delete this player in Settings.</li>
+              <li><strong>Reminders:</strong> if you allow them, the game sets a few gentle reminders on your device. They're made on your device, and nothing is sent anywhere.</li>
               <li><strong>No analytics:</strong> we don't add any analytics of our own.</li>
             </ul>
           </section>
@@ -103,9 +104,11 @@
             <li>whether you bought "Remove ads";</li>
             <li>how many drinks you've bought the developer, and the order numbers of the latest ones, so no drink is counted twice;</li>
             <li>the daily tower's progress;</li>
-            <li>your anonymous leaderboard sign-in (kept by Unity's software so you keep the same player and name), any daily score waiting to be sent, and your best daily finish. If you've deleted your leaderboard player, the game remembers that instead, so it doesn't make a new one until you ask for one.</li>
+            <li>your anonymous leaderboard sign-in (kept by Unity's software so you keep the same player and name), any daily score waiting to be sent, and your best daily finish. If you've deleted your leaderboard player, the game remembers that instead, so it doesn't make a new one until you ask for one;</li>
+            <li>for reminders: whether you've switched them off in Settings, the times of day you last started playing (the last 10), how many times the game has asked about them and when, and the words of the last one.</li>
           </ul>
-          <p>You can clear your progress with <strong>Settings &gt; Reset progress</strong>, or remove everything by uninstalling the game. Uninstalling doesn't delete your leaderboard player at Unity, so on iPhone and iPad do that first in Settings if you want it gone (see section 4).</p>
+          <p><strong>Reminders.</strong> If you allow them, the app sets reminders on your device: one when there's a new daily tower, and now and then an invitation back to the building site (three at most after you stop playing, then none until you play again, and none between 9 pm and 9 am). Reminders are made on your device; nothing is sent anywhere, to us or to anyone else, and there is no push service. To choose when to show them, the app keeps on your device the times of day you last started playing. You can turn them off in the game's Settings or in your device's settings.</p>
+          <p>You can clear your progress with <strong>Settings &gt; Reset progress</strong> (your settings and your reminders choice stay), or remove everything by uninstalling the game. Uninstalling doesn't delete your leaderboard player at Unity, so on iPhone and iPad do that first in Settings if you want it gone (see section 4).</p>
 
           <h2 id="ads">2. Ads (LevelPlay by Unity, and its ad partners)</h2>
           <p>The free version shows:</p>
@@ -210,7 +213,7 @@
           </ul>
 
           <h2 id="children">5. Children</h2>
-          <p>Up a Storey is for a general audience aged 13 and over. It isn't directed at children under 13, and we don't knowingly collect personal data from them.</p>
+          <p>Up a Storey is for a general audience aged 13 and over. It isn't directed at children under 13, and we don't knowingly collect personal data from them. The game has no push notifications: its optional reminders are made on the device and send nothing.</p>
 
           <h2 id="rights">6. Your rights</h2>
           <p>If you're in the UK or EEA, you have rights under the UK GDPR and the EU GDPR, including:</p>
@@ -237,7 +240,6 @@
 
           <h2 id="changes">9. Changes</h2>
           <p>If this policy changes, we'll update this page and the date at the top.</p>
-
         </div>
       </div>
     </article>
