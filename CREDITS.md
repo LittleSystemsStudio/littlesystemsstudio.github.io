@@ -48,7 +48,7 @@ The site loads no fonts or scripts from other websites.
 | The home page's animated level (`assets/js/level.js`, `level-data.js`) | Drawn in the browser from the same demo level data. | Little Systems Studio's own. |
 | Interface icons (arrow, mail, sun, moon) | Simple shapes drawn for this site, inline in the HTML. | Little Systems Studio's own. |
 
-No stock photos, third-party icon sets or AI-generated images are used.
+No stock photos or third-party icon sets are used.
 
 ## Trademarks
 
