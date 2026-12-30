@@ -29,6 +29,7 @@ serves the files as they are (`.nojekyll` switches Jekyll off).
 | `games/updraught/index.html`, `updraught/privacy/`, `updraught/index.html` | The Updraught game page (also its support page), its privacy policy (the game links to this exact URL, so never move it) and a short address that redirects to the game page |
 | `games/reef-kraken/index.html` | The Reef Kraken game page (also its support page), with wide screenshots (`.shots.is-wide`) because the game is played in landscape. Its privacy policy is at `reef-kraken/privacy/` (the game links to that exact URL, so never move it), and `reef-kraken/index.html` is a short address that redirects to the game page |
 | `games/nightfare/index.html`, `games/branch-line-patience/index.html`, `games/dewdrop-spider/index.html` | The NightFare, Branch Line Patience and Dewdrop Spider game pages (also their support pages). Each privacy policy is at `<id>/privacy/` (the game links to that exact URL, so never move it), and `<id>/index.html` is a short address that redirects to the game page |
+| `games/buttonwise/index.html`, `games/early-saucer/index.html`, `games/stripewell/index.html`, `games/tusk-to-tide/index.html` | The Buttonwise, Early Saucer, Stripewell and Tusk to Tide game pages (also their support pages; Tusk to Tide's has wide screenshots). Their privacy policies are at `buttonwise/privacy/`, `earlysaucer/privacy/`, `stripewell/privacy/` and `tusk-and-tide/privacy/` (the games link to those exact URLs, so never move them), and the `index.html` in each of those folders is a short address that redirects to the game page |
 | `assets/js/products.js` | **Every product, game and app**, in display order. `kind: "tool"` shows on the home page; `kind: "game"` and `kind: "app"` on the Games & apps page |
 | `assets/js/site.js` | Theme toggle, product grid, copy-email button |
 | `assets/js/level.js`, `level-data.js` | The hero's animated level, drawn from Behavior 2D's real demo NavMesh |
@@ -55,7 +56,7 @@ Games and apps share the Games & apps tab (its address stays `games/`).
    them from 1206×2622 screenshots.
 2. Write the page's text in `game_pages.py`, also kept outside this repo, and run it. It writes `games/<id>/index.html`,
    the `products.js` entry, the short address at `<id>/`, the `sitemap.xml` entry and the privacy page's links back.
-   Honeystone's and Updraught's pages are edited by hand.
+   The pages for Honeystone, Updraught, Buttonwise, Early Saucer, Stripewell and Tusk to Tide are edited by hand.
 3. Add the page to the plain list in `games/index.html` (the `noscript` text and the footer).
 4. If it has a privacy policy, publish it at `<id>/privacy/index.html` (copy `bloomhour/privacy/`, or make it with
    `privacy_md_to_html.py`, which copies `honeystone/privacy/`), link it from the page's support card and footer, and
